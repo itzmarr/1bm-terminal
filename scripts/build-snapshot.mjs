@@ -110,7 +110,7 @@ async function buildSnapshot(env) {
         awayLogo: fx.teams.away.logo,
         venue: fx.fixture.venue?.name || '',
         probs: [45, 25, 30],
-        probSrc: 'API-Sports + The Odds API',
+        probSrc: 'Estimasi awal — prior 45/25/30',
         picks: homeOdd
           ? [{ id: `${id}-h`, label: `${home} Menang`, prob: Math.round((1 / homeOdd) * 100), range: `${homeOdd.toFixed(2)}`, cat: 'aman', openOdds: openHome, marketOdds: homeOdd }]
           : [],
@@ -121,12 +121,14 @@ async function buildSnapshot(env) {
 
   // 3. PandaScore Esports (free 1.000 req/hour) — upcoming matches.
   // League is set from the REAL game: dota-2 -> 'dota2', mobile-legends -> 'mlbb', others -> 'lain'.
+  // Stale matches (scheduled before today) are skipped.
   if (env.PANDASCORE_KEY) {
     const ps = await safeJson(
       'https://api.pandascore.co/matches/upcoming?per_page=10',
       { Authorization: `Bearer ${env.PANDASCORE_KEY}` }
     );
     for (const m of ps || []) {
+      if (m.scheduled_at && new Date(m.scheduled_at).getTime() < new Date(today + 'T00:00:00Z').getTime()) continue;
       const t1 = m.opponents?.[0]?.opponent;
       const t2 = m.opponents?.[1]?.opponent;
       if (!t1 || !t2) continue;
@@ -148,10 +150,10 @@ async function buildSnapshot(env) {
         awayLogo: t2.image_url || '',
         venue: m.tournament?.name || '',
         probs: [50, 0, 50],
-        probSrc: 'PandaScore Free Tier + Liquipedia',
+        probSrc: 'Estimasi awal 50/50 — PandaScore',
         picks: [
-          { id: `ps-${m.id}-1`, label: `${t1.name} Menang (${fmt})`, prob: 50, range: `${fmt} · isi odds`, cat: 'berani', marketOdds: null },
-          { id: `ps-${m.id}-2`, label: `${t2.name} Menang (${fmt})`, prob: 50, range: `${fmt} · isi odds`, cat: 'berani', alt: true, marketOdds: null },
+          { id: `ps-${m.id}-1`, label: `${t1.name} Menang (${fmt})`, prob: 50, range: `${fmt}`, cat: 'berani', marketOdds: null },
+          { id: `ps-${m.id}-2`, label: `${t2.name} Menang (${fmt})`, prob: 50, range: `${fmt}`, cat: 'berani', alt: true, marketOdds: null },
         ],
       });
       counts.esports++;
@@ -176,7 +178,7 @@ async function buildSnapshot(env) {
         awayTag: g.dire_name.slice(0, 4).toUpperCase(),
         venue: 'OpenDota Live Feed',
         probs: [50, 0, 50],
-        probSrc: 'OpenDota API',
+        probSrc: 'Estimasi awal 50/50 — OpenDota',
         why: `Skor terakhir tercatat: ${g.radiant_score} - ${g.dire_score}.`,
         picks: [],
       });
