@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T07:56:29.535Z",
+  "updatedAt": "2026-12-08T08:11:12.011Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
       "id": "fb-1647142",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Division di Honor",
       "kick": "2026-12-08T00:30:00+00:00",
@@ -25,7 +25,7 @@
     {
       "id": "fb-1654254",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Premier League",
       "kick": "2026-12-08T01:00:00+00:00",
@@ -45,7 +45,7 @@
     {
       "id": "fb-1650739",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Liga Nusantara",
       "kick": "2026-12-08T08:00:00+00:00",
@@ -65,7 +65,7 @@
     {
       "id": "fb-1622862",
       "sport": "football",
-      "league": "ucl",
+      "league": "liga1",
       "format": "90 Menit",
       "comp": "Liga 1",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -85,7 +85,7 @@
     {
       "id": "fb-1637740",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Liga 2",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -105,7 +105,7 @@
     {
       "id": "fb-1640238",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Federation Cup",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -125,7 +125,7 @@
     {
       "id": "fb-1640239",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Federation Cup",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -145,7 +145,7 @@
     {
       "id": "fb-1640240",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Federation Cup",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -165,7 +165,7 @@
     {
       "id": "fb-1650734",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Liga Nusantara",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -185,7 +185,7 @@
     {
       "id": "fb-1650735",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Liga Nusantara",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -205,7 +205,7 @@
     {
       "id": "fb-1650736",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Liga Nusantara",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -225,7 +225,7 @@
     {
       "id": "fb-1650737",
       "sport": "football",
-      "league": "ucl",
+      "league": "lain",
       "format": "90 Menit",
       "comp": "Liga Nusantara",
       "kick": "2026-12-08T08:30:00+00:00",
@@ -245,7 +245,7 @@
     {
       "id": "ps-1819305",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "Exort Fiesta (Bo3)",
       "kick": "2026-11-22T18:00:00Z",
@@ -285,7 +285,7 @@
     {
       "id": "ps-1856028",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "VCT (Bo3)",
       "kick": "2026-12-08T08:00:00Z",
@@ -365,7 +365,7 @@
     {
       "id": "ps-1854546",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "European Pro League (Bo3)",
       "kick": "2026-12-08T09:00:00Z",
@@ -405,7 +405,7 @@
     {
       "id": "ps-1852549",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "United21 (Bo3)",
       "kick": "2026-12-08T09:00:00Z",
@@ -485,7 +485,7 @@
     {
       "id": "ps-1856029",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "VCT (Bo3)",
       "kick": "2026-12-08T10:00:00Z",
@@ -525,7 +525,7 @@
     {
       "id": "ps-1848563",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "ESL Challenger League (Bo3)",
       "kick": "2026-12-08T10:00:00Z",
@@ -565,7 +565,7 @@
     {
       "id": "ps-1848557",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "ESL Challenger League (Bo3)",
       "kick": "2026-12-08T10:00:00Z",
@@ -605,7 +605,7 @@
     {
       "id": "ps-1861115",
       "sport": "esports",
-      "league": "mlbb",
+      "league": "lain",
       "format": "Bo3",
       "comp": "IntoTheTV x SOOP SC2 League (Bo3)",
       "kick": "2026-12-08T11:00:00Z",
