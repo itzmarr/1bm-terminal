@@ -198,6 +198,7 @@ section.blk{margin-top:30px}
 .m-time small{display:block;color:var(--dim);font-size:10.5px;text-align:right}
 .score-final{font-family:var(--font-m);font-weight:700;font-size:13px;color:var(--acc2);background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.35);padding:3px 10px;border-radius:8px}
 .teams{font-family:var(--font-d);text-transform:uppercase;font-size:clamp(21px,4.6vw,27px);line-height:1.12;letter-spacing:.02em}
+.crest{width:26px;height:26px;object-fit:contain;vertical-align:-7px;margin-right:8px}
 .teams .vs{color:var(--dim);font-size:.62em;vertical-align:middle;margin:0 4px}
 .venue{font-size:12px;color:var(--dim);margin-top:-6px}
 .probbar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--bg2);border:1px solid var(--line)}
@@ -839,6 +840,7 @@ function leagueChip(m){
   if(m.league==='dota2') return '<span class="lchip esports">Dota 2</span>';
   return '<span class="lchip">'+esc(m.league||'')+'</span>';
 }
+function crest(url){ return url? '<img class="crest" src="'+esc(url)+'" alt="" loading="lazy" onerror="this.remove()"> ' : ''; }
 function probBar(m){
   const p=m.probs||[50,50];
   if(p.length===3){
@@ -924,7 +926,7 @@ function renderMatches(){
     h += '<div class="m-top">'+leagueChip(m)+'<span class="m-comp">'+esc(m.comp)+' · '+esc(m.format)+'</span>'
       + (fin? '<span class="tag fin">Selesai</span>' : '')
       + '<span class="m-time">'+esc(m.time)+' WITA<small>'+esc(m.dateLbl)+'</small></span></div>';
-    h += '<div class="teams">'+esc(m.home)+' <span class="vs">VS</span> '+esc(m.away)+'</div>';
+    h += '<div class="teams">'+crest(m.homeLogo)+esc(m.home)+' <span class="vs">VS</span> '+crest(m.awayLogo)+esc(m.away)+'</div>';
     if(m.venue) h += '<div class="venue">'+esc(m.venue)+'</div>';
     if(fin && m.score) h += '<div><span class="score-final">Skor akhir: '+esc(m.score)+'</span></div>';
     h += probBar(m);
@@ -1145,6 +1147,7 @@ function normalizeSnapshot(json){
       id: w.id || ('w'+i), league: w.league||'ucl', sport: w.sport||'football', format: w.format||'90 Menit',
       comp: w.comp||'Snapshot Worker', dateLbl, time: timeFmt, sort: valid? kick.toISOString() : (w.sort||day+'T'+timeFmt),
       day, venue: w.venue||'', home: w.home||'—', away: w.away||'—',
+      homeLogo: w.homeLogo||null, awayLogo: w.awayLogo||null,
       probs: Array.isArray(w.probs)? w.probs.filter(x=>x>0) : [50,50],
       probNote: w.probSrc? ('Sumber prob: '+w.probSrc):null,
       why: w.why||'', note: w.note||null, avoid:false, goals:0, status, score,
