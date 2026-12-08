@@ -78,6 +78,8 @@ async function buildSnapshot(env) {
   }
 
   // 2. API-Sports Football (100 req/day free) — today's fixtures.
+  // League is set from the REAL competition: only UEFA Champions League -> 'ucl',
+  // only Indonesia Liga 1 -> 'liga1'. Everything else -> 'lain' (still shown under "Semua").
   if (env.API_SPORTS_KEY) {
     const fb = await safeJson(
       `https://v3.football.api-sports.io/fixtures?date=${today}`,
@@ -91,10 +93,14 @@ async function buildSnapshot(env) {
       const mk = oddsMap[oKey] || [];
       const homeOdd = mk.find((o) => o.name === home)?.price || null;
       const openHome = await trackLineMovement(`${id}-h`, homeOdd);
+      const lg = fx.league || {};
+      let league = 'lain';
+      if (lg.name === 'UEFA Champions League') league = 'ucl';
+      else if (lg.country === 'Indonesia' && /^Liga 1$/i.test(lg.name || '')) league = 'liga1';
       matches.push({
         id,
         sport: 'football',
-        league: 'ucl',
+        league,
         format: '90 Menit',
         comp: fx.league.name,
         kick: fx.fixture.date,
@@ -114,6 +120,7 @@ async function buildSnapshot(env) {
   }
 
   // 3. PandaScore Esports (free 1.000 req/hour) — upcoming matches.
+  // League is set from the REAL game: dota-2 -> 'dota2', mobile-legends -> 'mlbb', others -> 'lain'.
   if (env.PANDASCORE_KEY) {
     const ps = await safeJson(
       'https://api.pandascore.co/matches/upcoming?per_page=10',
@@ -124,7 +131,7 @@ async function buildSnapshot(env) {
       const t2 = m.opponents?.[1]?.opponent;
       if (!t1 || !t2) continue;
       const slug = m.videogame?.slug || 'esports';
-      const league = slug.includes('dota') ? 'dota2' : 'mlbb';
+      const league = slug === 'dota-2' ? 'dota2' : slug === 'mobile-legends' ? 'mlbb' : 'lain';
       const fmt = m.number_of_games ? `Bo${m.number_of_games}` : 'Bo3';
       matches.push({
         id: `ps-${m.id}`,
