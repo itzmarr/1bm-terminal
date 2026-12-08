@@ -1,5 +1,5 @@
 /* 1BM Terminal — service worker: cache app shell & aset untuk akses offline. */
-const CACHE = '1bm-terminal-v3';
+const CACHE = '1bm-terminal-v4';
 const CORE = ['./', './icon-192.png', './icon-512.png', './manifest.webmanifest', './fonts/anton-400.woff2', './fonts/inter-var.woff2', './fonts/jetbrains-mono-var.woff2'];
 
 self.addEventListener('install', (e) => {
