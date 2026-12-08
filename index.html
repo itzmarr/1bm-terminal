@@ -482,10 +482,10 @@ footer p{font-size:12.5px;color:var(--dim);max-width:760px}
       <span class="hint">Tarik jadwal, odds &amp; hasil terbaru</span>
     </div>
     <div class="panel">
-      <p style="margin-top:0">Hubungkan endpoint snapshot worker untuk mengganti data lokal dengan snapshot terbaru — termasuk skor akhir &amp; status laga selesai, perubahan odds (open → market), dan laga hari ini. Status saat ini: <b style="color:var(--txt)">Belum terhubung — gunakan snapshot 8 Des 2026</b>.</p>
+      <p style="margin-top:0">Snapshot diperbarui otomatis tiap 30 menit lewat GitHub Actions — termasuk skor akhir &amp; status laga selesai, perubahan odds (open → market), dan laga hari ini. Status saat ini: <b style="color:var(--txt)">Belum terhubung — gunakan snapshot 8 Des 2026</b>.</p>
       <div class="field">
         <label for="endpoint">Endpoint snapshot.json</label>
-        <input id="endpoint" type="url" placeholder="https://1bm-snapshot-worker.nama.workers.dev/snapshot.json" autocomplete="off" />
+        <input id="endpoint" type="url" value="./snapshot.json" placeholder="./snapshot.json" autocomplete="off" />
       </div>
       <div class="btn-row">
         <button class="btn-acc" id="btnLoadWorker" type="button">Simpan &amp; muat</button>
@@ -1238,6 +1238,8 @@ renderSlip();
 renderLog();
 renderDaily({day:'2026-12-08', stamp:'Dari snapshot 8 Des 2026', dateLbl:'8 Des'});
 devig();
+/* Auto-load live snapshot from GitHub Actions (./snapshot.json) — silent fallback to built-in 8 Dec data. */
+(async ()=>{ try{ const j=await fetchSnapshot('./snapshot.json'); if(Array.isArray(j.matches)&&j.matches.length){ applySnapshot(j,'GitHub Actions'); } }catch(e){} })();
 tickClock(); setInterval(tickClock, 1000);
 </script>
 </body>

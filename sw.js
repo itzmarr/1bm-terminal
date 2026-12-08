@@ -1,5 +1,5 @@
 /* 1BM Terminal — service worker: cache app shell & aset untuk akses offline. */
-const CACHE = '1bm-terminal-v1';
+const CACHE = '1bm-terminal-v2';
 const CORE = ['./', './icon-192.png', './icon-512.png', './manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
@@ -20,6 +20,21 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
+  /* snapshot.json: network-first — always show the freshest data, cache only as offline fallback. */
+  if (new URL(req.url).pathname.endsWith('/snapshot.json')) {
+    e.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
   e.respondWith(
     caches.match(req).then((hit) => {
       const network = fetch(req)
