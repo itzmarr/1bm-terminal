@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:22:39.666Z",
+  "updatedAt": "2026-12-08T19:57:07.465Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -243,177 +243,17 @@
       "picks": []
     },
     {
-      "id": "ps-1859677",
-      "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "EPL Masters (Bo3)",
-      "kick": "2026-12-08T09:00:00Z",
-      "home": "Spirit Academy",
-      "away": "PuckChamp",
-      "homeTag": "TS.A",
-      "awayTag": "PckCp",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
-      "venue": "Group A",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1859677-1",
-          "label": "Spirit Academy Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1859677-2",
-          "label": "PuckChamp Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1856028",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "VCT (Bo3)",
-      "kick": "2026-12-08T09:00:00Z",
-      "home": "Jade Lions",
-      "away": "Sharper Esport",
-      "homeTag": "JL",
-      "awayTag": "SPE",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1856028-1",
-          "label": "Jade Lions Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1856028-2",
-          "label": "Sharper Esport Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1854546",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "European Pro League (Bo3)",
-      "kick": "2026-12-08T09:00:00Z",
-      "home": "G2 Ares",
-      "away": "Spirit Academy Green",
-      "homeTag": "G2.A",
-      "awayTag": "SPI",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135321/g2_esportslogo_square.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/137444/900px_team_spirit_academy_2021_logo.png",
-      "venue": "Group D",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1854546-1",
-          "label": "G2 Ares Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1854546-2",
-          "label": "Spirit Academy Green Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1852549",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "United21 (Bo3)",
-      "kick": "2026-12-08T09:00:00Z",
-      "home": "STATE",
-      "away": "WRAITH PCIFIC",
-      "homeTag": "STA",
-      "awayTag": "PCIFIC",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137861/600px_wopa_esport_2026_lightmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1852549-1",
-          "label": "STATE Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1852549-2",
-          "label": "WRAITH PCIFIC Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1835014",
+      "id": "ps-1835017",
       "sport": "esports",
       "league": "dota2",
       "format": "Bo3",
       "comp": "Esports Pro Circuit  (Bo3)",
-      "kick": "2026-12-08T09:00:00Z",
-      "home": "Team Synapse",
+      "kick": "2026-12-08T20:00:00Z",
+      "home": "Amaru Gaming",
       "away": "4ikibamboni",
-      "homeTag": "TS",
+      "homeTag": "AMA",
       "awayTag": "4iki",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137685/181px_amaru_gaming_allmode.png",
       "awayLogo": "",
       "venue": "Decider",
       "probs": [
@@ -424,15 +264,15 @@
       "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
-          "id": "ps-1835014-1",
-          "label": "Team Synapse Menang (Bo3)",
+          "id": "ps-1835017-1",
+          "label": "Amaru Gaming Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
         {
-          "id": "ps-1835014-2",
+          "id": "ps-1835017-2",
           "label": "4ikibamboni Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
@@ -443,57 +283,17 @@
       ]
     },
     {
-      "id": "ps-1856029",
+      "id": "ps-1859173",
       "sport": "esports",
       "league": "lain",
       "format": "Bo3",
-      "comp": "VCT (Bo3)",
-      "kick": "2026-12-08T10:00:00Z",
-      "home": "Xipto Esports",
-      "away": "Oasis Gaming",
-      "homeTag": "XE",
-      "awayTag": "OAS",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135281/1029px_xipto_esports_2025_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129397/oasis_gaming_2021_allmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1856029-1",
-          "label": "Xipto Esports Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1856029-2",
-          "label": "Oasis Gaming Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1848563",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "ESL Challenger League (Bo3)",
-      "kick": "2026-12-08T10:00:00Z",
-      "home": "Rooster",
-      "away": "MARKandLARRY",
-      "homeTag": "RSTR",
-      "awayTag": "MandL",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/127114/9881.png",
+      "comp": "Gamers Club Liga Série A (Bo3)",
+      "kick": "2026-12-08T21:30:00Z",
+      "home": "ALKA GAMING",
+      "away": "TROPA DO MICHA",
+      "homeTag": "ALKA",
+      "awayTag": "TDM",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138276/498px_alka_esports_allmode.png",
       "awayLogo": "",
       "venue": "Playoffs",
       "probs": [
@@ -504,16 +304,16 @@
       "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
-          "id": "ps-1848563-1",
-          "label": "Rooster Menang (Bo3)",
+          "id": "ps-1859173-1",
+          "label": "ALKA GAMING Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
         {
-          "id": "ps-1848563-2",
-          "label": "MARKandLARRY Menang (Bo3)",
+          "id": "ps-1859173-2",
+          "label": "TROPA DO MICHA Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
@@ -523,18 +323,18 @@
       ]
     },
     {
-      "id": "ps-1848557",
+      "id": "ps-1848605",
       "sport": "esports",
       "league": "lain",
       "format": "Bo3",
       "comp": "ESL Challenger League (Bo3)",
-      "kick": "2026-12-08T10:00:00Z",
-      "home": "Abyssal",
-      "away": "Ground Zero",
-      "homeTag": "ABY",
-      "awayTag": "GZ",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138092/team_abyssal_lightmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/125873/600px_ground_zero_gaming_2019_allmode.png",
+      "kick": "2026-12-08T22:00:00Z",
+      "home": "DENDELE CS",
+      "away": "BARCA",
+      "homeTag": "DEN",
+      "awayTag": "BAR",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138988/454px_dendele_cs_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139449/yu6_eji3.png",
       "venue": "Playoffs",
       "probs": [
         50,
@@ -544,16 +344,16 @@
       "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
-          "id": "ps-1848557-1",
-          "label": "Abyssal Menang (Bo3)",
+          "id": "ps-1848605-1",
+          "label": "DENDELE CS Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
         {
-          "id": "ps-1848557-2",
-          "label": "Ground Zero Menang (Bo3)",
+          "id": "ps-1848605-2",
+          "label": "BARCA Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
@@ -563,18 +363,218 @@
       ]
     },
     {
-      "id": "ps-1861115",
+      "id": "ps-1848592",
       "sport": "esports",
       "league": "lain",
       "format": "Bo3",
-      "comp": "IntoTheTV x SOOP SC2 League (Bo3)",
-      "kick": "2026-12-08T11:00:00Z",
-      "home": "ByuN",
-      "away": "Classic",
-      "homeTag": "BYU",
-      "awayTag": "CLA",
-      "homeLogo": "https://cdn-api.pandascore.co/images/player/image/43055/ezgif_1e6dd043466fb5.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/player/image/43310/classic_iem_taipei_2015.png",
+      "comp": "ESL Challenger League (Bo3)",
+      "kick": "2026-12-08T22:00:00Z",
+      "home": "ShindeN",
+      "away": "paiN",
+      "homeTag": "SHIN",
+      "awayTag": "paiN",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135468/241px_shinde_n_lightmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/125751/800px_pai_n_gaming_2023_lightmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1848592-1",
+          "label": "ShindeN Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1848592-2",
+          "label": "paiN Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1848687",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "ESL Challenger League (Bo3)",
+      "kick": "2026-12-09T02:00:00Z",
+      "home": "Overtake Sector",
+      "away": "Marsborne",
+      "homeTag": "OT",
+      "awayTag": "MARS",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138652/75px_overtake_lightmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1848687-1",
+          "label": "Overtake Sector Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1848687-2",
+          "label": "Marsborne Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1848674",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "ESL Challenger League (Bo3)",
+      "kick": "2026-12-09T02:00:00Z",
+      "home": "Voca",
+      "away": "LAG Gaming",
+      "homeTag": "VOCA",
+      "awayTag": "LAG",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137510/190px_team_voca_lightmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/132366/190px_lag_gaming_us_lightmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1848674-1",
+          "label": "Voca Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1848674-2",
+          "label": "LAG Gaming Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1856030",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "VCT (Bo3)",
+      "kick": "2026-12-09T06:00:00Z",
+      "home": "Fancy United",
+      "away": "Jade Lions",
+      "homeTag": "FCY",
+      "awayTag": "JL",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/130482/600px_fancy_united_esports_2022_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1856030-1",
+          "label": "Fancy United Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1856030-2",
+          "label": "Jade Lions Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1836952",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo5",
+      "comp": "Arena of Valor International Championship (Bo5)",
+      "kick": "2026-12-09T06:00:00Z",
+      "home": "WANIN Flash Wolves",
+      "away": "FPT Polytechnic",
+      "homeTag": "FW",
+      "awayTag": "FPL",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/133968/800px_flash_wolves_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/136576/190px_fpt_polytechnic.png",
+      "venue": "Group Stage",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1836952-1",
+          "label": "WANIN Flash Wolves Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1836952-2",
+          "label": "FPT Polytechnic Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1859747",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo1",
+      "comp": "MLBB Championship Tour (Bo1)",
+      "kick": "2026-12-09T06:10:00Z",
+      "home": "ESB Titans",
+      "away": "189 Esports",
+      "homeTag": "ESB",
+      "awayTag": "189",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/139721/800px_esb_legacy_mlbb_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139722/574px_189_esports_allmode.png",
       "venue": "Group A",
       "probs": [
         50,
@@ -584,18 +584,18 @@
       "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
-          "id": "ps-1861115-1",
-          "label": "ByuN Menang (Bo3)",
+          "id": "ps-1859747-1",
+          "label": "ESB Titans Menang (Bo1)",
           "prob": 50,
-          "range": "Bo3",
+          "range": "Bo1",
           "cat": "berani",
           "marketOdds": null
         },
         {
-          "id": "ps-1861115-2",
-          "label": "Classic Menang (Bo3)",
+          "id": "ps-1859747-2",
+          "label": "189 Esports Menang (Bo1)",
           "prob": 50,
-          "range": "Bo3",
+          "range": "Bo1",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -603,16 +603,16 @@
       ]
     },
     {
-      "id": "od-9126966936",
+      "id": "od-9128791703",
       "sport": "esports",
       "league": "dota2",
       "format": "Bo3",
-      "comp": "Dota 2 · DreamLeague Season 30",
+      "comp": "Dota 2 · EPL Masters 2026 ",
       "kick": "Terbaru (OpenDota)",
-      "home": "PARIVISION",
-      "away": "LGD Gaming",
-      "homeTag": "PARI",
-      "awayTag": "LGD ",
+      "home": "V",
+      "away": "Zero Tenacity",
+      "homeTag": "V",
+      "awayTag": "ZERO",
       "venue": "OpenDota Live Feed",
       "probs": [
         50,
@@ -620,20 +620,20 @@
         50
       ],
       "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 16 - 31.",
+      "why": "Skor terakhir tercatat: 26 - 7.",
       "picks": []
     },
     {
-      "id": "od-9126907278",
+      "id": "od-9128672997",
       "sport": "esports",
       "league": "dota2",
       "format": "Bo3",
-      "comp": "Dota 2 · DreamLeague Season 30",
+      "comp": "Dota 2 · EPL Masters 2026 ",
       "kick": "Terbaru (OpenDota)",
-      "home": "Xtreme Gaming",
-      "away": "CyberHero",
-      "homeTag": "XTRE",
-      "awayTag": "CYBE",
+      "home": "V",
+      "away": "Zero Tenacity",
+      "homeTag": "V",
+      "awayTag": "ZERO",
       "venue": "OpenDota Live Feed",
       "probs": [
         50,
@@ -641,20 +641,20 @@
         50
       ],
       "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 54 - 35.",
+      "why": "Skor terakhir tercatat: 9 - 40.",
       "picks": []
     },
     {
-      "id": "od-9126859663",
+      "id": "od-9128514650",
       "sport": "esports",
       "league": "dota2",
       "format": "Bo3",
-      "comp": "Dota 2 · DreamLeague Season 30",
+      "comp": "Dota 2 · EPL Masters 2026 ",
       "kick": "Terbaru (OpenDota)",
-      "home": "LEGION",
-      "away": "HULIGANI",
-      "homeTag": "LEGI",
-      "awayTag": "HULI",
+      "home": "Zero Tenacity",
+      "away": "V",
+      "homeTag": "ZERO",
+      "awayTag": "V",
       "venue": "OpenDota Live Feed",
       "probs": [
         50,
@@ -662,7 +662,7 @@
         50
       ],
       "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 27 - 15.",
+      "why": "Skor terakhir tercatat: 15 - 40.",
       "picks": []
     }
   ]
