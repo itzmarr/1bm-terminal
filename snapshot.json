@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:11:12.011Z",
+  "updatedAt": "2026-12-08T08:22:39.666Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -19,7 +19,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -39,7 +39,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -59,7 +59,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -79,7 +79,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -99,7 +99,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -119,7 +119,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -139,7 +139,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -159,7 +159,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -179,7 +179,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -199,7 +199,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -219,7 +219,7 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
     },
     {
@@ -239,88 +239,8 @@
         25,
         30
       ],
-      "probSrc": "API-Sports + The Odds API",
+      "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
-    },
-    {
-      "id": "ps-1819305",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "Exort Fiesta (Bo3)",
-      "kick": "2026-11-22T18:00:00Z",
-      "home": "LPH Gaming",
-      "away": "los kogutos",
-      "homeTag": "LPH",
-      "awayTag": "LK",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/136786/171px_lph_gaming_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/127837/201px_los_kogutos_new.png",
-      "venue": "Group Stage",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
-      "picks": [
-        {
-          "id": "ps-1819305-1",
-          "label": "LPH Gaming Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3 · isi odds",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1819305-2",
-          "label": "los kogutos Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3 · isi odds",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1856028",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "VCT (Bo3)",
-      "kick": "2026-12-08T08:00:00Z",
-      "home": "Jade Lions",
-      "away": "Sharper Esport",
-      "homeTag": "JL",
-      "awayTag": "SPE",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
-      "picks": [
-        {
-          "id": "ps-1856028-1",
-          "label": "Jade Lions Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3 · isi odds",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1856028-2",
-          "label": "Sharper Esport Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3 · isi odds",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
     },
     {
       "id": "ps-1859677",
@@ -341,13 +261,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1859677-1",
           "label": "Spirit Academy Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -355,7 +275,47 @@
           "id": "ps-1859677-2",
           "label": "PuckChamp Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1856028",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "VCT (Bo3)",
+      "kick": "2026-12-08T09:00:00Z",
+      "home": "Jade Lions",
+      "away": "Sharper Esport",
+      "homeTag": "JL",
+      "awayTag": "SPE",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1856028-1",
+          "label": "Jade Lions Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1856028-2",
+          "label": "Sharper Esport Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -381,13 +341,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1854546-1",
           "label": "G2 Ares Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -395,7 +355,7 @@
           "id": "ps-1854546-2",
           "label": "Spirit Academy Green Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -421,13 +381,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1852549-1",
           "label": "STATE Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -435,7 +395,7 @@
           "id": "ps-1852549-2",
           "label": "WRAITH PCIFIC Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -461,13 +421,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1835014-1",
           "label": "Team Synapse Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -475,7 +435,7 @@
           "id": "ps-1835014-2",
           "label": "4ikibamboni Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -501,13 +461,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1856029-1",
           "label": "Xipto Esports Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -515,7 +475,7 @@
           "id": "ps-1856029-2",
           "label": "Oasis Gaming Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -541,13 +501,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1848563-1",
           "label": "Rooster Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -555,7 +515,7 @@
           "id": "ps-1848563-2",
           "label": "MARKandLARRY Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -581,13 +541,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1848557-1",
           "label": "Abyssal Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -595,7 +555,7 @@
           "id": "ps-1848557-2",
           "label": "Ground Zero Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -621,13 +581,13 @@
         0,
         50
       ],
-      "probSrc": "PandaScore Free Tier + Liquipedia",
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
       "picks": [
         {
           "id": "ps-1861115-1",
           "label": "ByuN Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "marketOdds": null
         },
@@ -635,7 +595,7 @@
           "id": "ps-1861115-2",
           "label": "Classic Menang (Bo3)",
           "prob": 50,
-          "range": "Bo3 · isi odds",
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -659,7 +619,7 @@
         0,
         50
       ],
-      "probSrc": "OpenDota API",
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
       "why": "Skor terakhir tercatat: 16 - 31.",
       "picks": []
     },
@@ -680,7 +640,7 @@
         0,
         50
       ],
-      "probSrc": "OpenDota API",
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
       "why": "Skor terakhir tercatat: 54 - 35.",
       "picks": []
     },
@@ -701,7 +661,7 @@
         0,
         50
       ],
-      "probSrc": "OpenDota API",
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
       "why": "Skor terakhir tercatat: 27 - 15.",
       "picks": []
     }
