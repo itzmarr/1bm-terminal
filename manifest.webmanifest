@@ -1,0 +1,32 @@
+{
+  "background_color": "#0A0B0D",
+  "description": "Terminal simulasi prediksi sepak bola, UFC, MLBB, dan Dota 2. Tanpa uang asli.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "id",
+  "name": "1BM Terminal",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "short_name": "1BM",
+  "start_url": "./",
+  "theme_color": "#0A0B0D"
+}
