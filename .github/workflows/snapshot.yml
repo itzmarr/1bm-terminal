@@ -1,7 +1,7 @@
 # 1BM Snapshot — rebuilt twice an hour by GitHub Actions, no Cloudflare needed.
 # Cron at :07/:37 (off-peak) — GitHub's best-effort scheduler drops many :00/:30 slots.
 # Secrets (repo Settings → Secrets and variables → Actions):
-#   API_SPORTS_KEY, THE_ODDS_API_KEY, PANDASCORE_KEY (optional)
+#   FOOTBALL_DATA_KEY, THE_ODDS_API_KEY, PANDASCORE_KEY (optional)
 # Writes snapshot.json (+ open-odds.json, odds-cache.json) to the repo root,
 # served by GitHub Pages at ./snapshot.json — the PWA auto-loads it.
 name: Build snapshot
@@ -24,7 +24,7 @@ jobs:
           node-version: '24'
       - name: Build snapshot.json
         env:
-          API_SPORTS_KEY: ${{ secrets.API_SPORTS_KEY }}
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
           PANDASCORE_KEY: ${{ secrets.PANDASCORE_KEY }}
         run: node scripts/build-snapshot.mjs
