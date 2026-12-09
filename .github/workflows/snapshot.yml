@@ -1,4 +1,5 @@
-# 1BM Snapshot — rebuilt every 30 minutes by GitHub Actions, no Cloudflare needed.
+# 1BM Snapshot — rebuilt twice an hour by GitHub Actions, no Cloudflare needed.
+# Cron at :07/:37 (off-peak) — GitHub's best-effort scheduler drops many :00/:30 slots.
 # Secrets (repo Settings → Secrets and variables → Actions):
 #   API_SPORTS_KEY, THE_ODDS_API_KEY, PANDASCORE_KEY (optional)
 # Writes snapshot.json (+ open-odds.json, odds-cache.json) to the repo root,
@@ -7,7 +8,7 @@ name: Build snapshot
 
 on:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
