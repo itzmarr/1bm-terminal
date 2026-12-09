@@ -1,15 +1,19 @@
 // 1BM Snapshot Builder — GitHub Actions version.
-// Port of the Cloudflare Worker buildSnapshot (~/workspace/1bm-worker/1bm-worker/worker.js).
 // Runs twice an hour (:07/:37) via .github/workflows/snapshot.yml, writes snapshot.json at repo root.
 // No dependencies (Node 18+ global fetch). Secrets come from env vars (GitHub Actions secrets).
+// Football fixtures: football-data.org v4 (free: 10 req/min, no card) — ONE call to
+// /v4/matches?dateFrom={today}&dateTo={tomorrow} (dateTo is EXCLUSIVE on this endpoint).
+// (CL, PL, PD, SA, BL1, FL1, ELC, DED, PPL, BSA, EC, WC). Liga 1 Indonesia is NOT
+// covered and drops out of the snapshot for now. Free-tier scores are DELAYED,
+// not real-time live — FT scores arrive, in-play scores may lag.
 // State files committed to the repo: open-odds.json (open odds per pick, 3-day idea),
 // odds-cache.json — PER-LEAGUE The Odds API cache, 12h TTL, v2 format:
 //   { version: 2, leagues: { "<sportKey>": { fetchedAt, odds: [...], remaining } } }
 // Free tier is only 500 credits/mo (1 credit per odds call: 1 region x 1 market).
 // Worst case 6 leagues x 2/day x 30 = 360/mo. Odds are fetched ONLY for leagues
 // present in today's selected fixtures, so a normal day costs far less.
-// FAIL-LOUD: if the API-Sports fixtures feed fails, the build exits non-zero and
-// nothing is committed — the last good snapshot stays live. Never commit 0 football.
+// FAIL-LOUD: if the football-data.org fixtures feed fails, the build exits non-zero
+// and nothing is committed — the last good snapshot stays live. Never commit 0 football.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -48,14 +52,14 @@ async function fetchFixturesVerbose(url, headers = {}) {
       const res = await fetch(url, { headers });
       if (res.ok) return { data: await res.json(), status: res.status };
       const body = await res.text().catch(() => '');
-      console.error(`API-Sports fixtures HTTP ${res.status}: ${String(body).slice(0, 200)} (percobaan ${attempt + 1}/2)`);
+      console.error(`football-data.org fixtures HTTP ${res.status}: ${String(body).slice(0, 200)} (percobaan ${attempt + 1}/2)`);
       if ((res.status === 429 || res.status >= 500) && attempt === 0) {
         await new Promise((r) => setTimeout(r, FIXTURE_RETRY_DELAY_MS));
         continue;
       }
       return { data: null, status: res.status };
     } catch (e) {
-      console.error(`API-Sports fixtures error: ${e.message} (percobaan ${attempt + 1}/2)`);
+      console.error(`football-data.org fixtures error: ${e.message} (percobaan ${attempt + 1}/2)`);
       if (attempt === 0) {
         await new Promise((r) => setTimeout(r, FIXTURE_RETRY_DELAY_MS));
         continue;
@@ -70,22 +74,40 @@ const openOdds = readJson('open-odds.json', {});
 let openOddsChanged = false;
 
 // League priority: UCL → Premier League → La Liga → Serie A → Bundesliga → Ligue 1 → Liga 1 → rest.
-// API-Sports league names; country guard where the name is ambiguous (e.g. Egypt also has a "Premier League").
+// football-data.org competition codes (free tier). Liga 1 Indonesia is not covered,
+// so 'liga1' never occurs from this feed — the tier is kept for the sort order.
 const LEAGUE_TIER = { ucl: 0, pl: 1, laliga: 2, seriea: 3, bundesliga: 4, ligue1: 5, liga1: 6, lain: 7 };
+const FD_COMP_CODE = { CL: 'ucl', PL: 'pl', PD: 'laliga', SA: 'seriea', BL1: 'bundesliga', FL1: 'ligue1' };
 function classifyLeague(lg) {
-  const name = lg.name || '';
-  const country = lg.country || '';
-  if (name === 'UEFA Champions League') return 'ucl';
-  if (name === 'Premier League' && country === 'England') return 'pl';
-  if (name === 'La Liga' && country === 'Spain') return 'laliga';
-  if (name === 'Serie A' && country === 'Italy') return 'seriea';
-  if (name === 'Bundesliga' && country === 'Germany') return 'bundesliga';
-  if (name === 'Ligue 1' && country === 'France') return 'ligue1';
-  if (country === 'Indonesia' && /^Liga 1$/i.test(name)) return 'liga1';
-  return 'lain';
+  return FD_COMP_CODE[lg.code] || 'lain';
 }
 function leagueTier(fx) {
   return LEAGUE_TIER[classifyLeague(fx.league || {})];
+}
+
+// football-data.org → internal fixture shape (the same shape the rest of the builder expects).
+// Status enums: SCHEDULED, TIMED, IN_PLAY, PAUSED, FINISHED, POSTPONED, SUSPENDED, CANCELLED, AWARDED.
+// AWARDED (walkover) maps to 'FT' — the match is decided with a final score.
+const FD_STATUS_SHORT = {
+  SCHEDULED: 'NS', TIMED: 'NS', IN_PLAY: '1H', PAUSED: 'HT', FINISHED: 'FT',
+  POSTPONED: 'PST', SUSPENDED: 'PST', CANCELLED: 'PST', AWARDED: 'FT',
+};
+function normalizeFdMatch(m) {
+  const ft = m.score?.fullTime || {};
+  return {
+    fixture: {
+      id: m.id,
+      date: m.utcDate,
+      venue: { name: m.venue || '' },
+      status: { short: FD_STATUS_SHORT[m.status] || 'NS' },
+    },
+    league: { code: m.competition?.code || '', name: m.competition?.name || '' },
+    teams: {
+      home: { name: m.homeTeam?.name || '', logo: m.homeTeam?.crest || '' },
+      away: { name: m.awayTeam?.name || '', logo: m.awayTeam?.crest || '' },
+    },
+    goals: { home: ft.home ?? null, away: ft.away ?? null },
+  };
 }
 
 // ---- Team-name handling (big-match filter + odds matching) ----
@@ -254,35 +276,42 @@ async function buildSnapshot(env) {
   const today = new Date().toISOString().slice(0, 10);
   const counts = { odds: 0, football: 0, esports: 0, dota: 0, market: 0, prior: 0 };
 
-  // 1. API-Sports Football (100 req/day free) — today's fixtures. FAIL-LOUD: if the
-  // feed is down/empty, exit non-zero so the workflow goes red and the last good
-  // snapshot stays live. Never commit a snapshot with 0 football.
-  if (!env.API_SPORTS_KEY) {
-    console.error('FATAL: API_SPORTS_KEY tidak ada — build dibatalkan agar snapshot lama tetap live');
+  // 1. football-data.org v4 (free: 10 req/min, no card) — today's matches, ONE call.
+  // Free tier covers 12 competitions; Liga 1 Indonesia is NOT covered and drops out.
+  // Free-tier scores are DELAYED, not real-time live — FT scores arrive, in-play may lag.
+  // NOTE: on /v4/matches the dateTo bound is EXCLUSIVE — dateFrom==dateTo returns 0
+  // matches (verified live 9 Dec 2026: Dec9->Dec9 = 0, Dec9->Dec10 = 14). The per-
+  // competition endpoint treats dateTo as inclusive, but /v4/matches does not.
+  // FAIL-LOUD: if the feed is down/empty, exit non-zero so the workflow goes red and the
+  // last good snapshot stays live. Never commit a snapshot with 0 football.
+  if (!env.FOOTBALL_DATA_KEY) {
+    console.error('FATAL: FOOTBALL_DATA_KEY tidak ada — build dibatalkan agar snapshot lama tetap live');
     process.exit(1);
   }
-  const { data: fb, status: fbStatus } = await fetchFixturesVerbose(
-    `https://v3.football.api-sports.io/fixtures?date=${today}`,
-    { 'x-apisports-key': env.API_SPORTS_KEY }
+  const tomorrow = new Date(Date.now() + 86400000).toISOString().slice(0, 10);
+  const { data: fd, status: fdStatus } = await fetchFixturesVerbose(
+    `https://api.football-data.org/v4/matches?dateFrom=${today}&dateTo=${tomorrow}`,
+    { 'X-Auth-Token': env.FOOTBALL_DATA_KEY }
   );
-  if (fb && fb.errors && Object.keys(fb.errors).length > 0) {
-    console.error(`FATAL: API-Sports mengembalikan error: ${JSON.stringify(fb.errors).slice(0, 300)} — build dibatalkan`);
+  if (!fd || !Array.isArray(fd.matches)) {
+    if (fdStatus === 401) {
+      console.error('FATAL: FOOTBALL_DATA_KEY ditolak (HTTP 401) — key salah atau tidak aktif, periksa secret FOOTBALL_DATA_KEY — build dibatalkan');
+    } else {
+      console.error(`FATAL: fixtures gagal dimuat (HTTP ${fdStatus}) — build dibatalkan`);
+    }
     process.exit(1);
   }
-  if (!fb || !Array.isArray(fb.response)) {
-    console.error(`FATAL: fixtures gagal dimuat (HTTP ${fbStatus}) — build dibatalkan`);
+  if (fd.matches.length === 0) {
+    console.error('FATAL: fixtures kosong (0 laga dari football-data.org) — build dibatalkan');
     process.exit(1);
   }
-  if (fb.response.length === 0) {
-    console.error('FATAL: fixtures kosong (0 laga dari API-Sports) — build dibatalkan');
-    process.exit(1);
-  }
-  console.log(`Fixtures API-Sports: ${fb.response.length} laga (HTTP ${fbStatus})`);
+  console.log(`Fixtures football-data.org: ${fd.matches.length} laga (HTTP ${fdStatus})`);
+  const fixturesRaw = fd.matches.map(normalizeFdMatch);
 
   // Priority: UCL / PL / La Liga full; Serie A, Bundesliga, Ligue 1, Liga 1 big-match-only;
   // 'lain' never selected. Sort the FULL day response by tier then kickoff, then cap.
   // Cap 12 football matches; raise to 18 when a priority fixture would otherwise be cut.
-  const fixtures = fb.response.filter(isBigMatch).slice().sort((a, b) => {
+  const fixtures = fixturesRaw.filter(isBigMatch).slice().sort((a, b) => {
     const ta = leagueTier(a);
     const tb = leagueTier(b);
     if (ta !== tb) return ta - tb;
@@ -291,7 +320,7 @@ async function buildSnapshot(env) {
   let cap = 12;
   if (fixtures.slice(12).some((fx) => leagueTier(fx) < 7)) cap = 18;
   const selected = fixtures.slice(0, cap);
-  console.log(`Seleksi: ${selected.length} laga bola (dari ${fb.response.length} fixture, ${fixtures.length} lolos filter)`);
+  console.log(`Seleksi: ${selected.length} laga bola (dari ${fixturesRaw.length} fixture, ${fixtures.length} lolos filter)`);
 
   // 2. The Odds API — real probabilities, ONLY for leagues present in the selection.
   const leaguesPresent = [...new Set(selected.map((fx) => classifyLeague(fx.league || {})))];
