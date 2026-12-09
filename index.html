@@ -806,6 +806,11 @@ function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('sh
 const FILTERS = [
  {k:'semua',label:'Semua',test:()=>true},
  {k:'ucl',label:'UCL',test:m=>m.league==='ucl'},
+ {k:'pl',label:'Premier League',test:m=>m.league==='pl'},
+ {k:'laliga',label:'La Liga',test:m=>m.league==='laliga'},
+ {k:'seriea',label:'Serie A',test:m=>m.league==='seriea'},
+ {k:'bundesliga',label:'Bundesliga',test:m=>m.league==='bundesliga'},
+ {k:'ligue1',label:'Ligue 1',test:m=>m.league==='ligue1'},
  {k:'liga1',label:'Liga 1',test:m=>m.league==='liga1'},
  {k:'ufc',label:'UFC',test:m=>m.league==='ufc'},
  {k:'mlbb',label:'MLBB',test:m=>m.league==='mlbb'},
@@ -827,6 +832,11 @@ function renderChips(){
 /* ================= MATCH RENDER ================= */
 function leagueChip(m){
   if(m.league==='ucl') return '<span class="lchip">UCL</span>';
+  if(m.league==='pl') return '<span class="lchip">Premier League</span>';
+  if(m.league==='laliga') return '<span class="lchip">La Liga</span>';
+  if(m.league==='seriea') return '<span class="lchip">Serie A</span>';
+  if(m.league==='bundesliga') return '<span class="lchip">Bundesliga</span>';
+  if(m.league==='ligue1') return '<span class="lchip">Ligue 1</span>';
   if(m.league==='liga1') return '<span class="lchip liga1">Liga 1</span>';
   if(m.league==='ufc') return '<span class="lchip ufc">UFC</span>';
   if(m.league==='mlbb') return '<span class="lchip esports">MLBB</span>';
@@ -1164,8 +1174,17 @@ function normalizeSnapshot(json){
     const time = valid? kick.toLocaleTimeString('id-ID',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit',hour12:false}).replace('.',' :').replace(':',' :') : (w.time||'');
     const timeFmt = valid? kick.toLocaleTimeString('en-GB',{timeZone:'Asia/Makassar',hour:'2-digit',minute:'2-digit',hour12:false}) : (w.time||'');
     const dateLbl = valid? kick.toLocaleDateString('id-ID',{timeZone:'Asia/Makassar',weekday:'long',day:'numeric',month:'short'}) : (w.dateLbl||'');
-    const status = (w.status==='finished'||w.finished||w.state==='finished')? 'finished':'upcoming';
-    const score = w.score || ((w.scoreHome!=null&&w.scoreAway!=null)? w.scoreHome+' – '+w.scoreAway : (w.result||null));
+    const rawStatus = String(w.status || w.state || '').toUpperCase();
+    const finishedShort = ['FT', 'AET', 'PEN'];
+    const liveShort = ['1H', 'HT', '2H', 'ET', 'BT', 'P', 'SUSP', 'INT'];
+    const status = (w.status === 'finished' || w.finished || w.state === 'finished' || finishedShort.includes(rawStatus))
+      ? 'finished'
+      : (liveShort.includes(rawStatus) ? 'live' : 'upcoming');
+    let score = null;
+    if (typeof w.score === 'string') score = w.score;
+    else if (w.score && w.score.home != null && w.score.away != null) score = w.score.home + ' – ' + w.score.away;
+    else if (w.scoreHome != null && w.scoreAway != null) score = w.scoreHome + ' – ' + w.scoreAway;
+    else score = w.result || null;
     return {
       id: w.id || ('w'+i), league: w.league||'ucl', sport: w.sport||'football', format: w.format||'90 Menit',
       comp: w.comp||'Snapshot GitHub Actions', dateLbl, time: timeFmt, sort: valid? kick.toISOString() : (w.sort||day+'T'+timeFmt),
