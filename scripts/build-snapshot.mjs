@@ -1,8 +1,8 @@
 // 1BM Snapshot Builder — GitHub Actions version.
-// Port of the Cloudflare Worker buildSnapshot.
-// Runs every 30 min via .github/workflows/snapshot.yml, writes snapshot.json at repo root.
+// Port of the Cloudflare Worker buildSnapshot (~/workspace/1bm-worker/1bm-worker/worker.js).
+// Runs twice an hour (:07/:37) via .github/workflows/snapshot.yml, writes snapshot.json at repo root.
 // No dependencies (Node 18+ global fetch). Secrets come from env vars (GitHub Actions secrets).
-// State files committed to the repo: open-odds.json (open odds per pick),
+// State files committed to the repo: open-odds.json (open odds per pick, 3-day idea),
 // odds-cache.json (The Odds API response, max 6h old — free tier is only 500 credits/mo).
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -35,6 +35,25 @@ async function safeJson(url, headers = {}) {
 
 const openOdds = readJson('open-odds.json', {});
 let openOddsChanged = false;
+
+// League priority: UCL → Premier League → La Liga → Serie A → Bundesliga → Ligue 1 → Liga 1 → rest.
+// API-Sports league names; country guard where the name is ambiguous (e.g. Egypt also has a "Premier League").
+const LEAGUE_TIER = { ucl: 0, pl: 1, laliga: 2, seriea: 3, bundesliga: 4, ligue1: 5, liga1: 6, lain: 7 };
+function classifyLeague(lg) {
+  const name = lg.name || '';
+  const country = lg.country || '';
+  if (name === 'UEFA Champions League') return 'ucl';
+  if (name === 'Premier League' && country === 'England') return 'pl';
+  if (name === 'La Liga' && country === 'Spain') return 'laliga';
+  if (name === 'Serie A' && country === 'Italy') return 'seriea';
+  if (name === 'Bundesliga' && country === 'Germany') return 'bundesliga';
+  if (name === 'Ligue 1' && country === 'France') return 'ligue1';
+  if (country === 'Indonesia' && /^Liga 1$/i.test(name)) return 'liga1';
+  return 'lain';
+}
+function leagueTier(fx) {
+  return LEAGUE_TIER[classifyLeague(fx.league || {})];
+}
 function trackLineMovement(pickId, currentOdds) {
   if (!currentOdds || currentOdds <= 1) return null;
   if (openOdds[pickId] == null) {
@@ -78,14 +97,24 @@ async function buildSnapshot(env) {
   }
 
   // 2. API-Sports Football (100 req/day free) — today's fixtures.
-  // League is set from the REAL competition: only UEFA Champions League -> 'ucl',
-  // only Indonesia Liga 1 -> 'liga1'. Everything else -> 'lain' (still shown under "Semua").
+  // Priority sort over the FULL day response (UCL first, then PL, La Liga, Serie A,
+  // Bundesliga, Ligue 1, Liga 1, rest; kickoff order inside each tier) — never the
+  // first 12 raw fixtures, or early obscure leagues crowd out UCL (17:45/20:00 UTC).
+  // Cap 12 football matches; raise to 18 when a priority league would otherwise be cut.
   if (env.API_SPORTS_KEY) {
     const fb = await safeJson(
       `https://v3.football.api-sports.io/fixtures?date=${today}`,
       { 'x-apisports-key': env.API_SPORTS_KEY }
     );
-    for (const fx of (fb?.response || []).slice(0, 12)) {
+    const fixtures = (fb?.response || []).slice().sort((a, b) => {
+      const ta = leagueTier(a);
+      const tb = leagueTier(b);
+      if (ta !== tb) return ta - tb;
+      return String(a.fixture?.date || '').localeCompare(String(b.fixture?.date || ''));
+    });
+    let cap = 12;
+    if (fixtures.slice(12).some((fx) => leagueTier(fx) < 7)) cap = 18;
+    for (const fx of fixtures.slice(0, cap)) {
       const id = `fb-${fx.fixture.id}`;
       const home = fx.teams.home.name;
       const away = fx.teams.away.name;
@@ -94,9 +123,9 @@ async function buildSnapshot(env) {
       const homeOdd = mk.find((o) => o.name === home)?.price || null;
       const openHome = await trackLineMovement(`${id}-h`, homeOdd);
       const lg = fx.league || {};
-      let league = 'lain';
-      if (lg.name === 'UEFA Champions League') league = 'ucl';
-      else if (lg.country === 'Indonesia' && /^Liga 1$/i.test(lg.name || '')) league = 'liga1';
+      const league = classifyLeague(lg);
+      const st = fx.fixture.status || {};
+      const gl = fx.goals || {};
       matches.push({
         id,
         sport: 'football',
@@ -109,6 +138,8 @@ async function buildSnapshot(env) {
         homeLogo: fx.teams.home.logo,
         awayLogo: fx.teams.away.logo,
         venue: fx.fixture.venue?.name || '',
+        status: st.short || 'NS',
+        score: { home: gl.home ?? null, away: gl.away ?? null },
         probs: [45, 25, 30],
         probSrc: 'Estimasi awal — prior 45/25/30',
         picks: homeOdd
@@ -120,8 +151,6 @@ async function buildSnapshot(env) {
   }
 
   // 3. PandaScore Esports (free 1.000 req/hour) — upcoming matches.
-  // League is set from the REAL game: dota-2 -> 'dota2', mobile-legends -> 'mlbb', others -> 'lain'.
-  // Stale matches (scheduled before today) are skipped.
   if (env.PANDASCORE_KEY) {
     const ps = await safeJson(
       'https://api.pandascore.co/matches/upcoming?per_page=10',
