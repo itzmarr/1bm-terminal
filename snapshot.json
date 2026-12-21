@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:42:12.083Z",
+  "updatedAt": "2026-12-21T07:10:56.550Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -61,46 +61,6 @@
       ],
       "probSrc": "Estimasi awal — prior 45/25/30",
       "picks": []
-    },
-    {
-      "id": "ps-1877807",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "ESEA (Bo3)",
-      "kick": "2026-12-21T01:30:00Z",
-      "home": "Marsborne",
-      "away": "FarmVille",
-      "homeTag": "MARS",
-      "awayTag": "FV",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png",
-      "awayLogo": "",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1877807-1",
-          "label": "Marsborne Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1877807-2",
-          "label": "FarmVille Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
     },
     {
       "id": "ps-1872346",
@@ -214,46 +174,6 @@
         {
           "id": "ps-1856467-2",
           "label": "Fire Flux Esports Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1882307",
-      "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "1win Streamers League (Bo3)",
-      "kick": "2026-12-21T10:00:00Z",
-      "home": "Stariy bog Team",
-      "away": "Lizok_ssk Team",
-      "homeTag": "SBT",
-      "awayTag": "LIZ",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1882307-1",
-          "label": "Stariy bog Team Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1882307-2",
-          "label": "Lizok_ssk Team Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
@@ -423,6 +343,86 @@
       ]
     },
     {
+      "id": "ps-1885046",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Esports Pro Circuit  (Bo3)",
+      "kick": "2026-12-21T12:00:00Z",
+      "home": "Zero Tenacity",
+      "away": "Eclipse",
+      "homeTag": "Z10",
+      "awayTag": "ECP",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+      "awayLogo": "",
+      "venue": "Seed Stage Group B",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1885046-1",
+          "label": "Zero Tenacity Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1885046-2",
+          "label": "Eclipse Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1882372",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "BetBoom Streamers Battle (Bo3)",
+      "kick": "2026-12-21T12:00:00Z",
+      "home": "Team OverDrive",
+      "away": "Team Solo",
+      "homeTag": "OverDrive",
+      "awayTag": "Solo",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139798/team_solo_bbsb7_allmode.png",
+      "venue": "Group A",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1882372-1",
+          "label": "Team OverDrive Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1882372-2",
+          "label": "Team Solo Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
       "id": "od-9158357870",
       "sport": "esports",
       "league": "dota2",
@@ -472,9 +472,9 @@
       "comp": "Dota 2 · WINLINE Star Series Season 5",
       "kick": "Terbaru (OpenDota)",
       "home": "Rostik Club",
-      "away": "YBN Club",
+      "away": "Koma Club",
       "homeTag": "ROST",
-      "awayTag": "YBN ",
+      "awayTag": "KOMA",
       "venue": "OpenDota Live Feed",
       "probs": [
         50,
