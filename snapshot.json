@@ -1,67 +1,7 @@
 {
-  "updatedAt": "2026-12-21T23:48:52.492Z",
+  "updatedAt": "2026-12-22T06:36:33.152Z",
   "source": "1BM GitHub Actions",
   "matches": [
-    {
-      "id": "fb-560701",
-      "sport": "football",
-      "league": "pl",
-      "format": "90 Menit",
-      "comp": "Premier League",
-      "kick": "2026-12-21T20:00:00Z",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "homeLogo": "https://crests.football-data.org/61.png",
-      "awayLogo": "https://crests.football-data.org/58.png",
-      "venue": "",
-      "status": "FT",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "probs": [
-        46,
-        26,
-        28
-      ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-21)",
-      "picks": [
-        {
-          "id": "fb-560701-h",
-          "label": "Chelsea FC Menang",
-          "prob": 46,
-          "range": "2.14",
-          "cat": "aman",
-          "openOdds": 2.14,
-          "marketOdds": 2.14
-        }
-      ]
-    },
-    {
-      "id": "fb-564788",
-      "sport": "football",
-      "league": "laliga",
-      "format": "90 Menit",
-      "comp": "Primera Division",
-      "kick": "2026-12-21T20:00:00Z",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompié",
-      "homeLogo": "https://crests.football-data.org/77.png",
-      "awayLogo": "https://crests.football-data.org/90.png",
-      "venue": "",
-      "status": "FT",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "probs": [
-        45,
-        25,
-        30
-      ],
-      "probSrc": "Estimasi awal — prior 45/25/30",
-      "picks": []
-    },
     {
       "id": "ps-1872350",
       "sport": "esports",
@@ -374,6 +314,46 @@
         {
           "id": "ps-1883210-2",
           "label": "MilkiCow Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1882376",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "BetBoom Streamers Battle (Bo3)",
+      "kick": "2026-12-22T12:00:00Z",
+      "home": "Team chopper",
+      "away": "Team Aunkere",
+      "homeTag": "CHO",
+      "awayTag": "AUNK",
+      "homeLogo": "",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1882376-1",
+          "label": "Team chopper Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1882376-2",
+          "label": "Team Aunkere Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
           "cat": "berani",
