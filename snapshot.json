@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:40:38.565Z",
+  "updatedAt": "2026-12-26T23:37:03.205Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -214,10 +214,10 @@
       "homeLogo": "https://crests.football-data.org/67.png",
       "awayLogo": "https://crests.football-data.org/65.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 2
       },
       "probs": [
         27,
