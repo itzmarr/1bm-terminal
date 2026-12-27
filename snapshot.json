@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:57:29.868Z",
+  "updatedAt": "2026-12-27T21:25:08.880Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -49,9 +49,9 @@
       "homeLogo": "https://crests.football-data.org/66.png",
       "awayLogo": "https://crests.football-data.org/351.png",
       "venue": "",
-      "status": "1H",
+      "status": "FT",
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "probs": [
@@ -84,10 +84,10 @@
       "homeLogo": "https://crests.football-data.org/354.png",
       "awayLogo": "https://crests.football-data.org/57.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       },
       "probs": [
         11,
@@ -104,86 +104,6 @@
           "cat": "aman",
           "openOdds": 9,
           "marketOdds": 9
-        }
-      ]
-    },
-    {
-      "id": "ps-1872372",
-      "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "CIS Battle (Bo3)",
-      "kick": "2026-12-27T17:45:00Z",
-      "home": "Spirit Academy",
-      "away": "ggsel",
-      "homeTag": "TS.A",
-      "awayTag": "GGS",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
-      "awayLogo": "",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1872372-1",
-          "label": "Spirit Academy Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1872372-2",
-          "label": "ggsel Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1896214",
-      "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "Esports Pro Circuit  (Bo3)",
-      "kick": "2026-12-27T18:00:00Z",
-      "home": "Legends Gaming",
-      "away": "V",
-      "homeTag": "LEG",
-      "awayTag": "V",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-      "awayLogo": "",
-      "venue": "Decider Stage B",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1896214-1",
-          "label": "Legends Gaming Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1896214-2",
-          "label": "V Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
         }
       ]
     },
@@ -348,57 +268,175 @@
       ]
     },
     {
-      "id": "od-9173345152",
+      "id": "ps-1892209",
       "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "Dota 2 · EPL Masters 2026 ",
-      "kick": "Terbaru (OpenDota)",
-      "home": "Pipsqueak + 4",
-      "away": "Yellow Submarine",
-      "homeTag": "PIPS",
-      "awayTag": "YELL",
-      "venue": "OpenDota Live Feed",
+      "league": "lain",
+      "format": "Bo5",
+      "comp": "EPL World Series (Bo5)",
+      "kick": "2026-12-28T07:00:00Z",
+      "home": "PRO Esports",
+      "away": "NAVI Junior",
+      "homeTag": "PRO",
+      "awayTag": "NAVI.J",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135447/800px_pro_esports_v3_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139820/593px_natus_vincere_junior_2021_lightmode(2).png",
+      "venue": "Playoffs",
       "probs": [
         50,
         0,
         50
       ],
-      "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 30 - 13.",
-      "picks": []
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1892209-1",
+          "label": "PRO Esports Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1892209-2",
+          "label": "NAVI Junior Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
     },
     {
-      "id": "od-9173114465",
+      "id": "ps-1900014",
       "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "Dota 2 · PREMIER SERIES 2",
-      "kick": "Terbaru (OpenDota)",
-      "home": "Monaspa",
-      "away": "4Pirates",
-      "homeTag": "MONA",
-      "awayTag": "4PIR",
-      "venue": "OpenDota Live Feed",
+      "league": "lain",
+      "format": "Bo5",
+      "comp": "Honor of Kings (Bo5)",
+      "kick": "2026-12-28T07:30:00Z",
+      "home": "Kagendra",
+      "away": "BOOM Esports",
+      "homeTag": "KAG",
+      "awayTag": "BOOM",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/133853/kagendra_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/135682/600px_boom_esports_allmode.png",
+      "venue": "Group D",
       "probs": [
         50,
         0,
         50
       ],
-      "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 33 - 25.",
-      "picks": []
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1900014-1",
+          "label": "Kagendra Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1900014-2",
+          "label": "BOOM Esports Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
     },
     {
-      "id": "od-9173077518",
+      "id": "ps-1872376",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "CIS Battle (Bo3)",
+      "kick": "2026-12-28T08:00:00Z",
+      "home": "MODUS",
+      "away": "Monaspa",
+      "homeTag": "MODUS",
+      "awayTag": "Mnsp",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1872376-1",
+          "label": "MODUS Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1872376-2",
+          "label": "Monaspa Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1896210",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Esports Pro Circuit  (Bo3)",
+      "kick": "2026-12-28T09:00:00Z",
+      "home": "potn9ki",
+      "away": "Eclipse",
+      "homeTag": "P-",
+      "awayTag": "ECP",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
+      "awayLogo": "",
+      "venue": "Decider stage A",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1896210-1",
+          "label": "potn9ki Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1896210-2",
+          "label": "Eclipse Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "od-9173874399",
       "sport": "esports",
       "league": "dota2",
       "format": "Bo3",
       "comp": "Dota 2 · WINLINE Star Series Season 5",
       "kick": "Terbaru (OpenDota)",
-      "home": "NS Club",
+      "home": "gpk Club",
       "away": "Daxak Club",
-      "homeTag": "NS C",
+      "homeTag": "GPK ",
       "awayTag": "DAXA",
       "venue": "OpenDota Live Feed",
       "probs": [
@@ -407,7 +445,49 @@
         50
       ],
       "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 10 - 34.",
+      "why": "Skor terakhir tercatat: 34 - 10.",
+      "picks": []
+    },
+    {
+      "id": "od-9173720784",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · WINLINE Star Series Season 5",
+      "kick": "Terbaru (OpenDota)",
+      "home": "gpk Club",
+      "away": "Daxak Club",
+      "homeTag": "GPK ",
+      "awayTag": "DAXA",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 35 - 10.",
+      "picks": []
+    },
+    {
+      "id": "od-9173696855",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · PREMIER SERIES 2",
+      "kick": "Terbaru (OpenDota)",
+      "home": "Team Spirit Academy",
+      "away": "ggsel",
+      "homeTag": "TEAM",
+      "awayTag": "GGSE",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 22 - 35.",
       "picks": []
     }
   ]
