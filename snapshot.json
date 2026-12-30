@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:57:16.502Z",
+  "updatedAt": "2026-12-30T22:44:58.475Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -14,28 +14,18 @@
       "homeLogo": "https://crests.football-data.org/1076.png",
       "awayLogo": "https://crests.football-data.org/402.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 3
       },
       "probs": [
-        21,
-        23,
-        56
+        45,
+        25,
+        30
       ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560713-h",
-          "label": "Coventry City FC Menang",
-          "prob": 21,
-          "range": "4.80",
-          "cat": "aman",
-          "openOdds": 4.7,
-          "marketOdds": 4.8
-        }
-      ]
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
     },
     {
       "id": "fb-560715",
@@ -49,98 +39,18 @@
       "homeLogo": "https://crests.football-data.org/67.png",
       "awayLogo": "https://crests.football-data.org/351.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 2
       },
       "probs": [
-        47,
-        27,
-        26
+        45,
+        25,
+        30
       ],
-      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560715-h",
-          "label": "Newcastle United FC Menang",
-          "prob": 47,
-          "range": "2.14",
-          "cat": "aman",
-          "openOdds": 2.18,
-          "marketOdds": 2.14
-        }
-      ]
-    },
-    {
-      "id": "fb-560712",
-      "sport": "football",
-      "league": "pl",
-      "format": "90 Menit",
-      "comp": "Premier League",
-      "kick": "2026-12-30T19:30:00Z",
-      "home": "Fulham FC",
-      "away": "Arsenal FC",
-      "homeLogo": "https://crests.football-data.org/63.png",
-      "awayLogo": "https://crests.football-data.org/57.png",
-      "venue": "",
-      "status": "NS",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probs": [
-        14,
-        22,
-        64
-      ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560712-h",
-          "label": "Fulham FC Menang",
-          "prob": 14,
-          "range": "7.40",
-          "cat": "aman",
-          "openOdds": 7.4,
-          "marketOdds": 7.4
-        }
-      ]
-    },
-    {
-      "id": "fb-560721",
-      "sport": "football",
-      "league": "pl",
-      "format": "90 Menit",
-      "comp": "Premier League",
-      "kick": "2026-12-30T19:30:00Z",
-      "home": "Crystal Palace FC",
-      "away": "AFC Bournemouth",
-      "homeLogo": "https://crests.football-data.org/354.png",
-      "awayLogo": "https://crests.football-data.org/bournemouth.png",
-      "venue": "",
-      "status": "NS",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probs": [
-        26,
-        26,
-        48
-      ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560721-h",
-          "label": "Crystal Palace FC Menang",
-          "prob": 26,
-          "range": "3.85",
-          "cat": "aman",
-          "openOdds": 3.95,
-          "marketOdds": 3.85
-        }
-      ]
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
     },
     {
       "id": "fb-560717",
@@ -154,28 +64,68 @@
       "homeLogo": "https://crests.football-data.org/66.png",
       "awayLogo": "https://crests.football-data.org/71.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       },
       "probs": [
-        61,
-        22,
-        17
+        45,
+        25,
+        30
       ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560717-h",
-          "label": "Manchester United FC Menang",
-          "prob": 61,
-          "range": "1.63",
-          "cat": "aman",
-          "openOdds": 1.63,
-          "marketOdds": 1.63
-        }
-      ]
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
+    },
+    {
+      "id": "fb-560712",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "homeLogo": "https://crests.football-data.org/63.png",
+      "awayLogo": "https://crests.football-data.org/57.png",
+      "venue": "",
+      "status": "FT",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "probs": [
+        45,
+        25,
+        30
+      ],
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
+    },
+    {
+      "id": "fb-560721",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "homeLogo": "https://crests.football-data.org/354.png",
+      "awayLogo": "https://crests.football-data.org/bournemouth.png",
+      "venue": "",
+      "status": "FT",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "probs": [
+        45,
+        25,
+        30
+      ],
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
     },
     {
       "id": "fb-560718",
@@ -189,28 +139,18 @@
       "homeLogo": "https://crests.football-data.org/349.png",
       "awayLogo": "https://crests.football-data.org/61.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 4
       },
       "probs": [
-        19,
-        23,
-        58
+        45,
+        25,
+        30
       ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560718-h",
-          "label": "Ipswich Town FC Menang",
-          "prob": 19,
-          "range": "5.40",
-          "cat": "aman",
-          "openOdds": 5.5,
-          "marketOdds": 5.4
-        }
-      ]
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
     },
     {
       "id": "fb-560714",
@@ -224,68 +164,18 @@
       "homeLogo": "https://crests.football-data.org/58.png",
       "awayLogo": "https://crests.football-data.org/64.png",
       "venue": "",
-      "status": "NS",
+      "status": "FT",
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 5
       },
       "probs": [
-        38,
+        45,
         25,
-        37
+        30
       ],
-      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-30)",
-      "picks": [
-        {
-          "id": "fb-560714-h",
-          "label": "Aston Villa FC Menang",
-          "prob": 38,
-          "range": "2.60",
-          "cat": "aman",
-          "openOdds": 2.64,
-          "marketOdds": 2.6
-        }
-      ]
-    },
-    {
-      "id": "ps-1897442",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo5",
-      "comp": "3D!+Pomi Series (Bo5)",
-      "kick": "2026-12-30T17:00:00Z",
-      "home": "Nicoract",
-      "away": "DefMars",
-      "homeTag": "NIC",
-      "awayTag": "DEF",
-      "homeLogo": "",
-      "awayLogo": "",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1897442-1",
-          "label": "Nicoract Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1897442-2",
-          "label": "DefMars Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
     },
     {
       "id": "ps-1878570",
@@ -321,6 +211,46 @@
           "label": "UU Gamers Menang (Bo5)",
           "prob": 50,
           "range": "Bo5",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1906370",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo7",
+      "comp": "Honor of Kings (Bo7)",
+      "kick": "2026-12-31T09:00:00Z",
+      "home": "Aurora Gaming",
+      "away": "Influence Rage",
+      "homeTag": "RORA",
+      "awayTag": "INF",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138653/600px_aurora_gaming_2025_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/135684/600px_influence_rage_2023_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1906370-1",
+          "label": "Aurora Gaming Menang (Bo7)",
+          "prob": 50,
+          "range": "Bo7",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1906370-2",
+          "label": "Influence Rage Menang (Bo7)",
+          "prob": 50,
+          "range": "Bo7",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -448,6 +378,46 @@
       ]
     },
     {
+      "id": "ps-1906375",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo7",
+      "comp": "Honor of Kings (Bo7)",
+      "kick": "2026-12-31T12:30:00Z",
+      "home": "Bigetron by Vitality",
+      "away": "Team Stallions",
+      "homeTag": "BTR",
+      "awayTag": "TEA",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137560/900px_bigetron_by_vitality_full_lightmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139731/stallions__saudi_arabian_team__allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1906375-1",
+          "label": "Bigetron by Vitality Menang (Bo7)",
+          "prob": 50,
+          "range": "Bo7",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1906375-2",
+          "label": "Team Stallions Menang (Bo7)",
+          "prob": 50,
+          "range": "Bo7",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
       "id": "ps-1883234",
       "sport": "esports",
       "league": "lain",
@@ -486,6 +456,149 @@
           "marketOdds": null
         }
       ]
+    },
+    {
+      "id": "ps-1883230",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "WardiTV (Bo3)",
+      "kick": "2026-12-31T13:20:00Z",
+      "home": "Nicoract",
+      "away": "Shameless",
+      "homeTag": "NIC",
+      "awayTag": "SHA",
+      "homeLogo": "",
+      "awayLogo": "",
+      "venue": "Seeding Group 2",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1883230-1",
+          "label": "Nicoract Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1883230-2",
+          "label": "Shameless Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1883238",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "WardiTV (Bo3)",
+      "kick": "2026-12-31T14:00:00Z",
+      "home": "ByuN",
+      "away": "Zoun",
+      "homeTag": "BYU",
+      "awayTag": "ZOU",
+      "homeLogo": "https://cdn-api.pandascore.co/images/player/image/43055/ezgif_1e6dd043466fb5.png",
+      "awayLogo": "",
+      "venue": "Seeding Group 2",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1883238-1",
+          "label": "ByuN Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1883238-2",
+          "label": "Zoun Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "od-9178889034",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · PREMIER SERIES 2",
+      "kick": "Terbaru (OpenDota)",
+      "home": "Zero Tenacity",
+      "away": "Yellow Submarine",
+      "homeTag": "ZERO",
+      "awayTag": "YELL",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 27 - 48.",
+      "picks": []
+    },
+    {
+      "id": "od-9178730157",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · PREMIER SERIES 2",
+      "kick": "Terbaru (OpenDota)",
+      "home": "Zero Tenacity",
+      "away": "Yellow Submarine",
+      "homeTag": "ZERO",
+      "awayTag": "YELL",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 35 - 48.",
+      "picks": []
+    },
+    {
+      "id": "od-9178552014",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · PREMIER SERIES 2",
+      "kick": "Terbaru (OpenDota)",
+      "home": "Yellow Submarine",
+      "away": "Zero Tenacity",
+      "homeTag": "YELL",
+      "awayTag": "ZERO",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 28 - 54.",
+      "picks": []
     }
   ]
 }
