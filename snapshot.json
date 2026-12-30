@@ -1,109 +1,249 @@
 {
-  "updatedAt": "2026-12-29T20:26:54.354Z",
+  "updatedAt": "2026-12-30T01:34:33.844Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
-      "id": "fb-560719",
+      "id": "fb-560713",
       "sport": "football",
       "league": "pl",
       "format": "90 Menit",
       "comp": "Premier League",
-      "kick": "2026-12-29T19:30:00Z",
-      "home": "Tottenham Hotspur FC",
-      "away": "Brighton & Hove Albion FC",
-      "homeLogo": "https://crests.football-data.org/73.png",
-      "awayLogo": "https://crests.football-data.org/397.png",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Coventry City FC",
+      "away": "Brentford FC",
+      "homeLogo": "https://crests.football-data.org/1076.png",
+      "awayLogo": "https://crests.football-data.org/402.png",
       "venue": "",
-      "status": "1H",
+      "status": "NS",
       "score": {
-        "home": 1,
-        "away": 1
+        "home": null,
+        "away": null
       },
       "probs": [
-        22,
-        37,
-        41
-      ],
-      "probSrc": "Pasar — The Odds API, de-vig (18 bandar, 2026-12-29)",
-      "picks": [
-        {
-          "id": "fb-560719-h",
-          "label": "Tottenham Hotspur FC Menang",
-          "prob": 22,
-          "range": "4.60",
-          "cat": "aman",
-          "openOdds": 3.05,
-          "marketOdds": 4.6
-        }
-      ]
-    },
-    {
-      "id": "fb-560716",
-      "sport": "football",
-      "league": "pl",
-      "format": "90 Menit",
-      "comp": "Premier League",
-      "kick": "2026-12-29T19:30:00Z",
-      "home": "Hull City AFC",
-      "away": "Leeds United FC",
-      "homeLogo": "https://crests.football-data.org/322.png",
-      "awayLogo": "https://crests.football-data.org/341.png",
-      "venue": "",
-      "status": "1H",
-      "score": {
-        "home": 0,
-        "away": 3
-      },
-      "probs": [
-        0,
-        1,
-        99
-      ],
-      "probSrc": "Pasar — The Odds API, de-vig (7 bandar, 2026-12-29)",
-      "picks": [
-        {
-          "id": "fb-560716-h",
-          "label": "Hull City AFC Menang",
-          "prob": 0,
-          "range": "380.00",
-          "cat": "aman",
-          "openOdds": 4.7,
-          "marketOdds": 380
-        }
-      ]
-    },
-    {
-      "id": "fb-560720",
-      "sport": "football",
-      "league": "pl",
-      "format": "90 Menit",
-      "comp": "Premier League",
-      "kick": "2026-12-29T20:15:00Z",
-      "home": "Everton FC",
-      "away": "Manchester City FC",
-      "homeLogo": "https://crests.football-data.org/62.png",
-      "awayLogo": "https://crests.football-data.org/65.png",
-      "venue": "",
-      "status": "1H",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "probs": [
-        14,
+        21,
         23,
-        63
+        56
       ],
       "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-29)",
       "picks": [
         {
-          "id": "fb-560720-h",
-          "label": "Everton FC Menang",
-          "prob": 14,
-          "range": "7.20",
+          "id": "fb-560713-h",
+          "label": "Coventry City FC Menang",
+          "prob": 21,
+          "range": "4.70",
           "cat": "aman",
-          "openOdds": 5.75,
-          "marketOdds": 7.2
+          "openOdds": 4.7,
+          "marketOdds": 4.7
+        }
+      ]
+    },
+    {
+      "id": "fb-560715",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest FC",
+      "homeLogo": "https://crests.football-data.org/67.png",
+      "awayLogo": "https://crests.football-data.org/351.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        45,
+        27,
+        28
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2026-12-29)",
+      "picks": [
+        {
+          "id": "fb-560715-h",
+          "label": "Newcastle United FC Menang",
+          "prob": 45,
+          "range": "2.18",
+          "cat": "aman",
+          "openOdds": 2.18,
+          "marketOdds": 2.18
+        }
+      ]
+    },
+    {
+      "id": "fb-560712",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Fulham FC",
+      "away": "Arsenal FC",
+      "homeLogo": "https://crests.football-data.org/63.png",
+      "awayLogo": "https://crests.football-data.org/57.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        14,
+        22,
+        64
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-29)",
+      "picks": [
+        {
+          "id": "fb-560712-h",
+          "label": "Fulham FC Menang",
+          "prob": 14,
+          "range": "7.40",
+          "cat": "aman",
+          "openOdds": 7.4,
+          "marketOdds": 7.4
+        }
+      ]
+    },
+    {
+      "id": "fb-560721",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "homeLogo": "https://crests.football-data.org/354.png",
+      "awayLogo": "https://crests.football-data.org/bournemouth.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        25,
+        26,
+        49
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-29)",
+      "picks": [
+        {
+          "id": "fb-560721-h",
+          "label": "Crystal Palace FC Menang",
+          "prob": 25,
+          "range": "3.95",
+          "cat": "aman",
+          "openOdds": 3.95,
+          "marketOdds": 3.95
+        }
+      ]
+    },
+    {
+      "id": "fb-560717",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T19:30:00Z",
+      "home": "Manchester United FC",
+      "away": "Sunderland AFC",
+      "homeLogo": "https://crests.football-data.org/66.png",
+      "awayLogo": "https://crests.football-data.org/71.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        61,
+        22,
+        17
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-29)",
+      "picks": [
+        {
+          "id": "fb-560717-h",
+          "label": "Manchester United FC Menang",
+          "prob": 61,
+          "range": "1.63",
+          "cat": "aman",
+          "openOdds": 1.63,
+          "marketOdds": 1.63
+        }
+      ]
+    },
+    {
+      "id": "fb-560718",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T20:15:00Z",
+      "home": "Ipswich Town FC",
+      "away": "Chelsea FC",
+      "homeLogo": "https://crests.football-data.org/349.png",
+      "awayLogo": "https://crests.football-data.org/61.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        18,
+        22,
+        60
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-29)",
+      "picks": [
+        {
+          "id": "fb-560718-h",
+          "label": "Ipswich Town FC Menang",
+          "prob": 18,
+          "range": "5.50",
+          "cat": "aman",
+          "openOdds": 5.5,
+          "marketOdds": 5.5
+        }
+      ]
+    },
+    {
+      "id": "fb-560714",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2026-12-30T20:15:00Z",
+      "home": "Aston Villa FC",
+      "away": "Liverpool FC",
+      "homeLogo": "https://crests.football-data.org/58.png",
+      "awayLogo": "https://crests.football-data.org/64.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        38,
+        25,
+        37
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2026-12-29)",
+      "picks": [
+        {
+          "id": "fb-560714-h",
+          "label": "Aston Villa FC Menang",
+          "prob": 38,
+          "range": "2.64",
+          "cat": "aman",
+          "openOdds": 2.64,
+          "marketOdds": 2.64
         }
       ]
     },
@@ -388,6 +528,48 @@
       ]
     },
     {
+      "id": "od-9178889034",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · PREMIER SERIES 2",
+      "kick": "Terbaru (OpenDota)",
+      "home": "Zero Tenacity",
+      "away": "Yellow Submarine",
+      "homeTag": "ZERO",
+      "awayTag": "YELL",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 27 - 48.",
+      "picks": []
+    },
+    {
+      "id": "od-9178730157",
+      "sport": "esports",
+      "league": "dota2",
+      "format": "Bo3",
+      "comp": "Dota 2 · PREMIER SERIES 2",
+      "kick": "Terbaru (OpenDota)",
+      "home": "Zero Tenacity",
+      "away": "Yellow Submarine",
+      "homeTag": "ZERO",
+      "awayTag": "YELL",
+      "venue": "OpenDota Live Feed",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — OpenDota",
+      "why": "Skor terakhir tercatat: 35 - 48.",
+      "picks": []
+    },
+    {
       "id": "od-9178552014",
       "sport": "esports",
       "league": "dota2",
@@ -406,48 +588,6 @@
       ],
       "probSrc": "Estimasi awal 50/50 — OpenDota",
       "why": "Skor terakhir tercatat: 28 - 54.",
-      "picks": []
-    },
-    {
-      "id": "od-9178384530",
-      "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "Dota 2 · PREMIER SERIES 2",
-      "kick": "Terbaru (OpenDota)",
-      "home": "Zero Tenacity",
-      "away": "Yellow Submarine",
-      "homeTag": "ZERO",
-      "awayTag": "YELL",
-      "venue": "OpenDota Live Feed",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 27 - 39.",
-      "picks": []
-    },
-    {
-      "id": "od-9178240693",
-      "sport": "esports",
-      "league": "dota2",
-      "format": "Bo3",
-      "comp": "Dota 2 · PREMIER SERIES 2",
-      "kick": "Terbaru (OpenDota)",
-      "home": "Zero Tenacity",
-      "away": "Yellow Submarine",
-      "homeTag": "ZERO",
-      "awayTag": "YELL",
-      "venue": "OpenDota Live Feed",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — OpenDota",
-      "why": "Skor terakhir tercatat: 45 - 26.",
       "picks": []
     }
   ]
