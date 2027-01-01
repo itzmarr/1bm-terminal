@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:38:00.316Z",
+  "updatedAt": "2027-01-01T09:39:32.931Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -34,126 +34,6 @@
           "cat": "aman",
           "openOdds": 1.88,
           "marketOdds": 1.88
-        }
-      ]
-    },
-    {
-      "id": "ps-1878587",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo5",
-      "comp": "King Pro League (Bo5)",
-      "kick": "2027-01-01T06:00:00Z",
-      "home": "Hero JiuJing",
-      "away": "Team WE",
-      "homeTag": "Hero",
-      "awayTag": "WE",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/129035/173px_nanjing_hero_jiujing_2021.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129042/190px_team_we_notext.png",
-      "venue": "Stage 1 Group 3",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1878587-1",
-          "label": "Hero JiuJing Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1878587-2",
-          "label": "Team WE Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1906371",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo7",
-      "comp": "Honor of Kings (Bo7)",
-      "kick": "2027-01-01T09:00:00Z",
-      "home": "Rex Regum Qeon",
-      "away": "Nongshim RedForce",
-      "homeTag": "RRQ",
-      "awayTag": "NS",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/136630/600px_rex_regum_qeon_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/136543/600px_ns_redforce_allmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1906371-1",
-          "label": "Rex Regum Qeon Menang (Bo7)",
-          "prob": 50,
-          "range": "Bo7",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1906371-2",
-          "label": "Nongshim RedForce Menang (Bo7)",
-          "prob": 50,
-          "range": "Bo7",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1878588",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo5",
-      "comp": "King Pro League (Bo5)",
-      "kick": "2027-01-01T09:00:00Z",
-      "home": "Kuaishou Gaming",
-      "away": "Douyu Gaming",
-      "homeTag": "KSG",
-      "awayTag": "DYG",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/129036/782px_kuaishou_gaming_2025_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129031/164px_douyu_gaming_logo.png",
-      "venue": "Stage 1 Group 3",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1878588-1",
-          "label": "Kuaishou Gaming Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1878588-2",
-          "label": "Douyu Gaming Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
         }
       ]
     },
@@ -391,6 +271,126 @@
           "label": "The Huns Esports Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1906372",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo7",
+      "comp": "Honor of Kings (Bo7)",
+      "kick": "2027-01-02T09:00:00Z",
+      "home": "Geekay Esports",
+      "away": "S8UL Esports",
+      "homeTag": "GE",
+      "awayTag": "S8UL",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138583/600px_geekay_esports_2024_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/138914/447px_s8_ul_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1906372-1",
+          "label": "Geekay Esports Menang (Bo7)",
+          "prob": 50,
+          "range": "Bo7",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1906372-2",
+          "label": "S8UL Esports Menang (Bo7)",
+          "prob": 50,
+          "range": "Bo7",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1900164",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "Asian Champions League (Bo3)",
+      "kick": "2027-01-02T09:00:00Z",
+      "home": "TYLOO",
+      "away": "madlikewizards",
+      "homeTag": "TYLOO",
+      "awayTag": "MAD",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/126269/madlikewizards.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1900164-1",
+          "label": "TYLOO Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1900164-2",
+          "label": "madlikewizards Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1898889",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo5",
+      "comp": "KPL Growth League (Bo5)",
+      "kick": "2027-01-02T09:00:00Z",
+      "home": "LT Gaming",
+      "away": "Bai Yi Gaming",
+      "homeTag": "LTG",
+      "awayTag": "BYG",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135956/213px_lt_gaming_hok_allmode.png",
+      "awayLogo": "",
+      "venue": "Group Stage",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1898889-1",
+          "label": "LT Gaming Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1898889-2",
+          "label": "Bai Yi Gaming Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
