@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:39:32.931Z",
+  "updatedAt": "2027-01-01T18:07:51.190Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -20,8 +20,8 @@
         "away": null
       },
       "probs": [
-        53,
-        27,
+        52,
+        28,
         20
       ],
       "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
@@ -29,91 +29,11 @@
         {
           "id": "fb-560724-h",
           "label": "Leeds United FC Menang",
-          "prob": 53,
-          "range": "1.88",
+          "prob": 52,
+          "range": "1.91",
           "cat": "aman",
           "openOdds": 1.88,
-          "marketOdds": 1.88
-        }
-      ]
-    },
-    {
-      "id": "ps-1878552",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo5",
-      "comp": "King Pro League (Bo5)",
-      "kick": "2027-01-01T12:00:00Z",
-      "home": "Talent Gaming",
-      "away": "Royal Never Give Up",
-      "homeTag": "TTG",
-      "awayTag": "RNG.M",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/129041/190px_talent_gaming_logo.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129040/190px_rng_logo.png",
-      "venue": "Stage 1 Group 1",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1878552-1",
-          "label": "Talent Gaming Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1878552-2",
-          "label": "Royal Never Give Up Menang (Bo5)",
-          "prob": 50,
-          "range": "Bo5",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1906377",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo7",
-      "comp": "Honor of Kings (Bo7)",
-      "kick": "2027-01-01T12:30:00Z",
-      "home": "DOMINATOR by NEMESIS",
-      "away": "Natus Vincere",
-      "homeTag": "DMT",
-      "awayTag": "NAVI",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/135678/600px_dominator_by_nemesis_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/139299/85px_natus_vincere_2021_lightmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1906377-1",
-          "label": "DOMINATOR by NEMESIS Menang (Bo7)",
-          "prob": 50,
-          "range": "Bo7",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1906377-2",
-          "label": "Natus Vincere Menang (Bo7)",
-          "prob": 50,
-          "range": "Bo7",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
+          "marketOdds": 1.91
         }
       ]
     },
@@ -391,6 +311,86 @@
           "label": "Bai Yi Gaming Menang (Bo5)",
           "prob": 50,
           "range": "Bo5",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1878572",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo5",
+      "comp": "King Pro League (Bo5)",
+      "kick": "2027-01-02T09:00:00Z",
+      "home": "LGD NBW",
+      "away": "Weibo Gaming",
+      "homeTag": "LGD",
+      "awayTag": "WB",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/133323/600px_lgdnbw_2023_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/129046/190px_weibo_gaming_logo.png",
+      "venue": "Stage 1 Group 2",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1878572-1",
+          "label": "LGD NBW Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1878572-2",
+          "label": "Weibo Gaming Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1900135",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "RES Showdown (Bo3)",
+      "kick": "2027-01-02T10:00:00Z",
+      "home": "BIG",
+      "away": "1113",
+      "homeTag": "BIG",
+      "awayTag": "111",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png",
+      "awayLogo": "",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1900135-1",
+          "label": "BIG Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1900135-2",
+          "label": "1113 Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
