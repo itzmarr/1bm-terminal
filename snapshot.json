@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2027-01-01T18:07:51.190Z",
+  "updatedAt": "2027-01-02T00:05:42.500Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
-      "id": "fb-560724",
+      "id": "fb-560730",
       "sport": "football",
       "league": "pl",
       "format": "90 Menit",
       "comp": "Premier League",
-      "kick": "2027-01-01T20:00:00Z",
-      "home": "Leeds United FC",
-      "away": "Everton FC",
-      "homeLogo": "https://crests.football-data.org/341.png",
-      "awayLogo": "https://crests.football-data.org/62.png",
+      "kick": "2027-01-02T12:30:00Z",
+      "home": "Brighton & Hove Albion FC",
+      "away": "Manchester United FC",
+      "homeLogo": "https://crests.football-data.org/397.png",
+      "awayLogo": "https://crests.football-data.org/66.png",
       "venue": "",
       "status": "NS",
       "score": {
@@ -20,22 +20,492 @@
         "away": null
       },
       "probs": [
-        52,
-        28,
-        20
+        54,
+        23,
+        23
       ],
       "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
       "picks": [
         {
-          "id": "fb-560724-h",
-          "label": "Leeds United FC Menang",
-          "prob": 52,
-          "range": "1.91",
+          "id": "fb-560730-h",
+          "label": "Brighton & Hove Albion FC Menang",
+          "prob": 54,
+          "range": "1.86",
           "cat": "aman",
-          "openOdds": 1.88,
-          "marketOdds": 1.91
+          "openOdds": 1.86,
+          "marketOdds": 1.86
         }
       ]
+    },
+    {
+      "id": "fb-560726",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T15:00:00Z",
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "homeLogo": "https://crests.football-data.org/71.png",
+      "awayLogo": "https://crests.football-data.org/322.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        48,
+        29,
+        23
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560726-h",
+          "label": "Sunderland AFC Menang",
+          "prob": 48,
+          "range": "2.08",
+          "cat": "aman",
+          "openOdds": 2.08,
+          "marketOdds": 2.08
+        }
+      ]
+    },
+    {
+      "id": "fb-560729",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T15:00:00Z",
+      "home": "Nottingham Forest FC",
+      "away": "Fulham FC",
+      "homeLogo": "https://crests.football-data.org/351.png",
+      "awayLogo": "https://crests.football-data.org/63.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        51,
+        27,
+        22
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560729-h",
+          "label": "Nottingham Forest FC Menang",
+          "prob": 51,
+          "range": "1.94",
+          "cat": "aman",
+          "openOdds": 1.94,
+          "marketOdds": 1.94
+        }
+      ]
+    },
+    {
+      "id": "fb-560723",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T15:00:00Z",
+      "home": "Brentford FC",
+      "away": "Crystal Palace FC",
+      "homeLogo": "https://crests.football-data.org/402.png",
+      "awayLogo": "https://crests.football-data.org/354.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        61,
+        22,
+        17
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560723-h",
+          "label": "Brentford FC Menang",
+          "prob": 61,
+          "range": "1.64",
+          "cat": "aman",
+          "openOdds": 1.64,
+          "marketOdds": 1.64
+        }
+      ]
+    },
+    {
+      "id": "fb-560725",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T15:00:00Z",
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "homeLogo": "https://crests.football-data.org/57.png",
+      "awayLogo": "https://crests.football-data.org/349.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        86,
+        10,
+        4
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560725-h",
+          "label": "Arsenal FC Menang",
+          "prob": 86,
+          "range": "1.17",
+          "cat": "aman",
+          "openOdds": 1.17,
+          "marketOdds": 1.17
+        }
+      ]
+    },
+    {
+      "id": "fb-560727",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T15:00:00Z",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "homeLogo": "https://crests.football-data.org/64.png",
+      "awayLogo": "https://crests.football-data.org/1076.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        79,
+        13,
+        8
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560727-h",
+          "label": "Liverpool FC Menang",
+          "prob": 79,
+          "range": "1.28",
+          "cat": "aman",
+          "openOdds": 1.28,
+          "marketOdds": 1.28
+        }
+      ]
+    },
+    {
+      "id": "fb-560722",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T17:30:00Z",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa FC",
+      "homeLogo": "https://crests.football-data.org/bournemouth.png",
+      "awayLogo": "https://crests.football-data.org/58.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        44,
+        26,
+        30
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560722-h",
+          "label": "AFC Bournemouth Menang",
+          "prob": 44,
+          "range": "2.29",
+          "cat": "aman",
+          "openOdds": 2.29,
+          "marketOdds": 2.29
+        }
+      ]
+    },
+    {
+      "id": "fb-564807",
+      "sport": "football",
+      "league": "laliga",
+      "format": "90 Menit",
+      "comp": "Primera Division",
+      "kick": "2027-01-02T13:00:00Z",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Club Atlético de Madrid",
+      "homeLogo": "https://crests.football-data.org/87.png",
+      "awayLogo": "https://crests.football-data.org/78.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        19,
+        24,
+        57
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (19 bandar, 2027-01-02)",
+      "picks": [
+        {
+          "id": "fb-564807-h",
+          "label": "Rayo Vallecano de Madrid Menang",
+          "prob": 19,
+          "range": "5.30",
+          "cat": "aman",
+          "openOdds": 5.3,
+          "marketOdds": 5.3
+        }
+      ]
+    },
+    {
+      "id": "fb-564800",
+      "sport": "football",
+      "league": "laliga",
+      "format": "90 Menit",
+      "comp": "Primera Division",
+      "kick": "2027-01-02T15:15:00Z",
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "homeLogo": "https://crests.football-data.org/88.png",
+      "awayLogo": "https://crests.football-data.org/95.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        37,
+        29,
+        34
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (21 bandar, 2027-01-02)",
+      "picks": [
+        {
+          "id": "fb-564800-h",
+          "label": "Levante UD Menang",
+          "prob": 37,
+          "range": "2.76",
+          "cat": "aman",
+          "openOdds": 2.76,
+          "marketOdds": 2.76
+        }
+      ]
+    },
+    {
+      "id": "fb-564799",
+      "sport": "football",
+      "league": "laliga",
+      "format": "90 Menit",
+      "comp": "Primera Division",
+      "kick": "2027-01-02T17:30:00Z",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "homeLogo": "https://crests.football-data.org/92.png",
+      "awayLogo": "https://crests.football-data.org/79.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        59,
+        23,
+        18
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (21 bandar, 2027-01-02)",
+      "picks": [
+        {
+          "id": "fb-564799-h",
+          "label": "Real Sociedad de Fútbol Menang",
+          "prob": 59,
+          "range": "1.69",
+          "cat": "aman",
+          "openOdds": 1.69,
+          "marketOdds": 1.69
+        }
+      ]
+    },
+    {
+      "id": "fb-564805",
+      "sport": "football",
+      "league": "laliga",
+      "format": "90 Menit",
+      "comp": "Primera Division",
+      "kick": "2027-01-02T20:00:00Z",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "FC Barcelona",
+      "homeLogo": "https://crests.football-data.org/80.png",
+      "awayLogo": "https://crests.football-data.org/81.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        6,
+        10,
+        84
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (20 bandar, 2027-01-02)",
+      "picks": [
+        {
+          "id": "fb-564805-h",
+          "label": "RCD Espanyol de Barcelona Menang",
+          "prob": 6,
+          "range": "17.00",
+          "cat": "aman",
+          "openOdds": 17,
+          "marketOdds": 17
+        }
+      ]
+    },
+    {
+      "id": "fb-558471",
+      "sport": "football",
+      "league": "seriea",
+      "format": "90 Menit",
+      "comp": "Serie A",
+      "kick": "2027-01-02T17:00:00Z",
+      "home": "AS Roma",
+      "away": "Frosinone Calcio",
+      "homeLogo": "https://crests.football-data.org/100.png",
+      "awayLogo": "https://crests.football-data.org/470.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        68,
+        17,
+        15
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2027-01-02)",
+      "picks": [
+        {
+          "id": "fb-558471-h",
+          "label": "AS Roma Menang",
+          "prob": 68,
+          "range": "1.48",
+          "cat": "aman",
+          "openOdds": 1.48,
+          "marketOdds": 1.48
+        }
+      ]
+    },
+    {
+      "id": "fb-558475",
+      "sport": "football",
+      "league": "seriea",
+      "format": "90 Menit",
+      "comp": "Serie A",
+      "kick": "2027-01-02T19:45:00Z",
+      "home": "AC Monza",
+      "away": "AC Milan",
+      "homeLogo": "https://crests.football-data.org/5911.png",
+      "awayLogo": "https://crests.football-data.org/98.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        21,
+        26,
+        53
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (25 bandar, 2027-01-02)",
+      "picks": [
+        {
+          "id": "fb-558475-h",
+          "label": "AC Monza Menang",
+          "prob": 21,
+          "range": "4.70",
+          "cat": "aman",
+          "openOdds": 4.7,
+          "marketOdds": 4.7
+        }
+      ]
+    },
+    {
+      "id": "fb-559587",
+      "sport": "football",
+      "league": "ligue1",
+      "format": "90 Menit",
+      "comp": "Ligue 1",
+      "kick": "2027-01-02T16:00:00Z",
+      "home": "Stade Brestois 29",
+      "away": "Olympique de Marseille",
+      "homeLogo": "https://crests.football-data.org/512.png",
+      "awayLogo": "https://crests.football-data.org/516.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        45,
+        25,
+        30
+      ],
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
+    },
+    {
+      "id": "fb-559590",
+      "sport": "football",
+      "league": "ligue1",
+      "format": "90 Menit",
+      "comp": "Ligue 1",
+      "kick": "2027-01-02T20:00:00Z",
+      "home": "AS Monaco FC",
+      "away": "OGC Nice",
+      "homeLogo": "https://crests.football-data.org/548.png",
+      "awayLogo": "https://crests.football-data.org/522.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        45,
+        25,
+        30
+      ],
+      "probSrc": "Estimasi awal — prior 45/25/30",
+      "picks": []
     },
     {
       "id": "ps-1900161",
