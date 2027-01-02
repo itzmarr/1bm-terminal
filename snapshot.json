@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T00:05:42.500Z",
+  "updatedAt": "2027-01-02T06:00:27.186Z",
   "source": "1BM GitHub Actions",
   "matches": [
     {
@@ -143,41 +143,6 @@
       ]
     },
     {
-      "id": "fb-560725",
-      "sport": "football",
-      "league": "pl",
-      "format": "90 Menit",
-      "comp": "Premier League",
-      "kick": "2027-01-02T15:00:00Z",
-      "home": "Arsenal FC",
-      "away": "Ipswich Town FC",
-      "homeLogo": "https://crests.football-data.org/57.png",
-      "awayLogo": "https://crests.football-data.org/349.png",
-      "venue": "",
-      "status": "NS",
-      "score": {
-        "home": null,
-        "away": null
-      },
-      "probs": [
-        86,
-        10,
-        4
-      ],
-      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
-      "picks": [
-        {
-          "id": "fb-560725-h",
-          "label": "Arsenal FC Menang",
-          "prob": 86,
-          "range": "1.17",
-          "cat": "aman",
-          "openOdds": 1.17,
-          "marketOdds": 1.17
-        }
-      ]
-    },
-    {
       "id": "fb-560727",
       "sport": "football",
       "league": "pl",
@@ -209,6 +174,41 @@
           "cat": "aman",
           "openOdds": 1.28,
           "marketOdds": 1.28
+        }
+      ]
+    },
+    {
+      "id": "fb-560725",
+      "sport": "football",
+      "league": "pl",
+      "format": "90 Menit",
+      "comp": "Premier League",
+      "kick": "2027-01-02T15:00:00Z",
+      "home": "Arsenal FC",
+      "away": "Ipswich Town FC",
+      "homeLogo": "https://crests.football-data.org/57.png",
+      "awayLogo": "https://crests.football-data.org/349.png",
+      "venue": "",
+      "status": "NS",
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "probs": [
+        86,
+        10,
+        4
+      ],
+      "probSrc": "Pasar — The Odds API, de-vig (24 bandar, 2027-01-01)",
+      "picks": [
+        {
+          "id": "fb-560725-h",
+          "label": "Arsenal FC Menang",
+          "prob": 86,
+          "range": "1.17",
+          "cat": "aman",
+          "openOdds": 1.17,
+          "marketOdds": 1.17
         }
       ]
     },
@@ -508,46 +508,6 @@
       "picks": []
     },
     {
-      "id": "ps-1900161",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo3",
-      "comp": "Asian Champions League (Bo3)",
-      "kick": "2027-01-02T05:00:00Z",
-      "home": "Chinggis Warriors",
-      "away": "Avengers",
-      "homeTag": "CW",
-      "awayTag": "AVG",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png",
-      "awayLogo": "",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1900161-1",
-          "label": "Chinggis Warriors Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1900161-2",
-          "label": "Avengers Menang (Bo3)",
-          "prob": 50,
-          "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
       "id": "ps-1898888",
       "sport": "esports",
       "league": "lain",
@@ -661,46 +621,6 @@
           "label": "The Huns Esports Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
-          "cat": "berani",
-          "alt": true,
-          "marketOdds": null
-        }
-      ]
-    },
-    {
-      "id": "ps-1906372",
-      "sport": "esports",
-      "league": "lain",
-      "format": "Bo7",
-      "comp": "Honor of Kings (Bo7)",
-      "kick": "2027-01-02T09:00:00Z",
-      "home": "Geekay Esports",
-      "away": "S8UL Esports",
-      "homeTag": "GE",
-      "awayTag": "S8UL",
-      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138583/600px_geekay_esports_2024_allmode.png",
-      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/138914/447px_s8_ul_allmode.png",
-      "venue": "Playoffs",
-      "probs": [
-        50,
-        0,
-        50
-      ],
-      "probSrc": "Estimasi awal 50/50 — PandaScore",
-      "picks": [
-        {
-          "id": "ps-1906372-1",
-          "label": "Geekay Esports Menang (Bo7)",
-          "prob": 50,
-          "range": "Bo7",
-          "cat": "berani",
-          "marketOdds": null
-        },
-        {
-          "id": "ps-1906372-2",
-          "label": "S8UL Esports Menang (Bo7)",
-          "prob": 50,
-          "range": "Bo7",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
@@ -861,6 +781,86 @@
           "label": "1113 Menang (Bo3)",
           "prob": 50,
           "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1900163",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo3",
+      "comp": "Asian Champions League (Bo3)",
+      "kick": "2027-01-02T11:00:00Z",
+      "home": "NEXVOID",
+      "away": "Morningstar",
+      "homeTag": "NEX",
+      "awayTag": "MSTAR",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png",
+      "awayLogo": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+      "venue": "Playoffs",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1900163-1",
+          "label": "NEXVOID Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1900163-2",
+          "label": "Morningstar Menang (Bo3)",
+          "prob": 50,
+          "range": "Bo3",
+          "cat": "berani",
+          "alt": true,
+          "marketOdds": null
+        }
+      ]
+    },
+    {
+      "id": "ps-1898890",
+      "sport": "esports",
+      "league": "lain",
+      "format": "Bo5",
+      "comp": "KPL Growth League (Bo5)",
+      "kick": "2027-01-02T12:00:00Z",
+      "home": "WLT Esports Club",
+      "away": "Glory Driven Group",
+      "homeTag": "WLT",
+      "awayTag": "GDG",
+      "homeLogo": "https://cdn-api.pandascore.co/images/team/image/137942/wlt_esports_club_allmode.png",
+      "awayLogo": "",
+      "venue": "Group Stage",
+      "probs": [
+        50,
+        0,
+        50
+      ],
+      "probSrc": "Estimasi awal 50/50 — PandaScore",
+      "picks": [
+        {
+          "id": "ps-1898890-1",
+          "label": "WLT Esports Club Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
+          "cat": "berani",
+          "marketOdds": null
+        },
+        {
+          "id": "ps-1898890-2",
+          "label": "Glory Driven Group Menang (Bo5)",
+          "prob": 50,
+          "range": "Bo5",
           "cat": "berani",
           "alt": true,
           "marketOdds": null
